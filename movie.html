@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Watch Hindi fantasy, time travel, adventure and emotional movies on ARYAN FICTION.">
+<title>Movie Details | ARYAN FICTION</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080b13;color:white;font-family:Arial,sans-serif;line-height:1.7}
+header{background:#111827;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid #d5a83e}
+.logo{font-size:24px;font-weight:bold;color:#e5b94e;letter-spacing:2px}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+.container{max-width:1000px;margin:auto;padding:35px 20px}
+.back{color:#e5b94e;text-decoration:none;display:inline-block;margin-bottom:22px}
+h1{color:#e5b94e;font-size:30px;line-height:1.5;margin-bottom:20px}
+.video{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+.content{background:#121927;border:1px solid #30394b;border-radius:12px;padding:25px;margin-top:25px}
+h2{color:#e5b94e;margin-bottom:12px;font-size:22px}
+p{color:#d0d3dc;margin-bottom:15px}
+.watch{display:inline-block;background:#d5a83e;color:#111;text-decoration:none;font-weight:bold;padding:10px 20px;border-radius:5px;margin-top:10px}
+footer{text-align:center;background:#05070c;padding:28px;color:#aaa;margin-top:40px}
+footer a{color:#e5b94e;text-decoration:none;margin:7px}
+@media(max-width:600px){header{justify-content:center;gap:12px;text-align:center}nav a{margin:5px 8px}h1{font-size:24px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">ARYAN FICTION</div>
+<nav>
+<a href="index.html">HOME</a>
+<a href="ai-movies.html">AI MOVIES</a>
+<a href="about.html">ABOUT</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+</header>
+
+<main class="container">
+<a class="back" href="ai-movies.html">← Back to All Movies</a>
+<h1 id="movieTitle">Movie Details</h1>
+
+<iframe id="movieVideo" class="video"
+src=""
+title="ARYAN FICTION Movie"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen></iframe>
+
+<section class="content">
+<h2>About This Movie</h2>
+<p id="movieDescription"></p>
+<h2>Movie Information</h2>
+<p id="movieInfo"></p>
+<a id="watchButton" class="watch" href="#" target="_blank" rel="noopener">▶ WATCH ON YOUTUBE</a>
+</section>
+</main>
+
+<footer>
+<p>© 2026 ARYAN FICTION. All Rights Reserved.</p>
+<a href="index.html">Home</a>
+<a href="ai-movies.html">AI Movies</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="contact.html">Contact</a>
+</footer>
+
+<script>
+const movies = {
+"1":{
+title:"गरीब इंजीनियर पहुँच गया 5500 साल अतीत में! 😱",
+id:"xkW31XBoouA",
+description:"एक गरीब इंजीनियर की जिंदगी उस समय पूरी तरह बदल जाती है, जब वह अचानक हजारों साल पुराने युग में पहुँच जाता है। एक अनजान दुनिया, रहस्यमयी घटनाएँ और ऐसा सफर जिसकी उसने कभी कल्पना भी नहीं की थी।",
+info:"श्रेणी: टाइम ट्रैवल, फैंटेसी और एडवेंचर | भाषा: हिंदी"
+},
+"2":{
+title:"जिस लड़की के लिए वो मरने तक दौड़ता रहा, उसी से आखिरी बार मिल भी नहीं पाया",
+id:"9F2gqQO7TUM",
+description:"एक भावुक प्रेम कहानी, जिसमें प्यार, इंतजार और अधूरी मुलाकात का दर्द देखने को मिलता है। क्या किस्मत दो दिलों को आखिरी बार मिलने का मौका देगी?",
+info:"श्रेणी: रोमांस और इमोशनल ड्रामा | भाषा: हिंदी"
+},
+"3":{
+title:"जिस दिन वो लौटी, उसकी जगह कोई और ले चुका था! 💔",
+id:"ULsFx7tXvHw",
+description:"कभी-कभी जिंदगी में वापसी इतनी देर से होती है कि सब कुछ बदल चुका होता है। यह कहानी प्यार, रिश्तों और दिल टूटने की भावनाओं को सामने लाती है।",
+info:"श्रेणी: रोमांस और इमोशनल ड्रामा | भाषा: हिंदी"
+},
+"4":{
+title:"2026 का लड़का अपनी Thar लेकर पहुंच गया हजारों साल पुराने राजा के युग में 😱",
+id:"CPifaJZR01A",
+description:"आधुनिक दुनिया का एक लड़का अपनी Thar के साथ अचानक राजा-महाराजाओं के पुराने युग में पहुँच जाता है। आधुनिक तकनीक और प्राचीन राजशाही के बीच शुरू होता है एक अनोखा रोमांच।",
+info:"श्रेणी: टाइम ट्रैवल, फैंटेसी और एडवेंचर | भाषा: हिंदी"
+},
+"5":{
+title:"राजकुमारी की 4 शर्तें",
+id:"rTtYJxYqBBk",
+description:"एक राजकुमारी की चार अनोखी शर्तें एक ऐसी कहानी की शुरुआत करती हैं, जहाँ रिश्तों, समझदारी और किस्मत की परीक्षा होती है।",
+info:"श्रेणी: राजशाही, फैंटेसी और ड्रामा | भाषा: हिंदी"
+},
+"6":{
+title:"महेंद्र गुप्त और ठग की बेटी",
+id:"tw6vD_--rds",
+description:"महेंद्र गुप्त और एक ठग की बेटी से जुड़ी यह कहानी रहस्य, रिश्तों और अप्रत्याशित घटनाओं से भरी है।",
+info:"श्रेणी: हिंदी कहानी और ड्रामा | भाषा: हिंदी"
+},
+"7":{
+title:"राजा के हंस को खा गई बहू 😱 फिर बुआजी ने जो चाल चली, सब हैरान रह गए",
+id:"2xirMkmSFFs",
+description:"राजा के हंस से जुड़ी एक अजीब घटना के बाद परिवार में ऐसा मोड़ आता है, जिसकी किसी ने उम्मीद नहीं की थी। फिर बुआजी अपनी चाल चलती हैं।",
+info:"श्रेणी: पारिवारिक कहानी और मनोरंजन | भाषा: हिंदी"
+},
+"8":{
+title:"रानी क्यों सभी राजकुमारों के सिर कटवा देती थी? | रहस्यमयी हिंदी कहानी",
+id:"tBDMOjNo28c",
+description:"एक रहस्यमयी रानी और उसके खौफनाक फैसलों के पीछे आखिर क्या राज छिपा है? जानिए इस रहस्यमयी राजमहल की कहानी।",
+info:"श्रेणी: रहस्य, राजशाही और हिंदी कहानी | भाषा: हिंदी"
+}
+};
+
+const params = new URLSearchParams(window.location.search);
+const movie = movies[params.get("id")];
+
+if(movie){
+ document.title = movie.title + " | ARYAN FICTION";
+ document.getElementById("movieTitle").textContent = movie.title;
+ document.getElementById("movieDescription").textContent = movie.description;
+ document.getElementById("movieInfo").textContent = movie.info;
+ document.getElementById("movieVideo").src = "https://www.youtube-nocookie.com/embed/" + movie.id;
+ document.getElementById("watchButton").href = "https://youtu.be/" + movie.id;
+}else{
+ document.getElementById("movieTitle").textContent = "Movie Not Found";
+ document.getElementById("movieDescription").textContent = "यह फिल्म नहीं मिली। कृपया सभी फिल्मों की लिस्ट देखें।";
+ document.getElementById("movieInfo").textContent = "";
+ document.getElementById("movieVideo").style.display = "none";
+ document.getElementById("watchButton").style.display = "none";
+}
+</script>
+</body>
+</html>
