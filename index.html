@@ -1,339 +1,395 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ARYAN FICTION | Enter Another World</title>
-<meta name="description" content="Explore cinematic Hindi fantasy stories, AI movies, time travel, horror and action adventures at Aryan Fiction.">
+<meta name="description" content="Explore cinematic Hindi fantasy stories, AI movies, time travel and adventures at Aryan Fiction.">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:#080d18;color:#f5f1e8;font-family:Arial,sans-serif}
-:root{--gold:#d8ad59;--muted:#a9adba}
-header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#090e19;border-bottom:1px solid #252b37;position:sticky;top:0;z-index:10}
-.logo{font-family:Georgia,serif;font-size:25px;font-weight:bold;color:var(--gold);letter-spacing:2px}
-nav{display:flex;gap:25px}
-nav a{color:#eee;text-decoration:none;font-size:13px;letter-spacing:1px}
+body{
+ background:#080d18;
+ color:#f5f1e8;
+ font-family:Arial,sans-serif;
+}
+:root{
+ --gold:#d8ad59;
+ --muted:#a9adba;
+}
+header{
+ min-height:76px;
+ padding:15px 7%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
+ flex-wrap:wrap;
+ background:#090e19;
+ border-bottom:1px solid #252b37;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+.logo{
+ font-family:Georgia,serif;
+ font-size:25px;
+ font-weight:bold;
+ color:var(--gold);
+ letter-spacing:2px;
+}
+nav{
+ display:flex;
+ align-items:center;
+ gap:22px;
+ flex-wrap:wrap;
+}
+nav a{
+ color:#eee;
+ text-decoration:none;
+ font-size:13px;
+ letter-spacing:1px;
+}
 nav a:hover{color:var(--gold)}
-.hero{min-height:590px;display:flex;align-items:center;padding:70px 9%;background:linear-gradient(90deg,#080d18 0%,rgba(8,13,24,.88) 42%,rgba(8,13,24,.2) 100%),linear-gradient(0deg,#080d18,transparent 45%),url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1900&q=85') center/cover}
+nav .movie-menu-btn{
+ background:linear-gradient(135deg,#f0d18a,#c28b32);
+ color:#101522;
+ padding:13px 19px;
+ border-radius:5px;
+ font-weight:bold;
+ box-shadow:0 4px 15px #d8ad5940;
+}
+nav .movie-menu-btn:hover{
+ background:#fff;
+ color:#101522;
+}
+.hero{
+ min-height:570px;
+ display:flex;
+ align-items:center;
+ padding:70px 9%;
+ background:
+ linear-gradient(90deg,#080d18 0%,rgba(8,13,24,.88) 42%,rgba(8,13,24,.2) 100%),
+ linear-gradient(0deg,#080d18,transparent 45%),
+ url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1900&q=85') center/cover;
+}
 .hero-content{max-width:650px}
-.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px;margin-bottom:22px}
-h1{font-family:Georgia,serif;font-size:clamp(48px,7vw,86px);line-height:1.04;margin-bottom:22px}
+.eyebrow{
+ color:var(--gold);
+ letter-spacing:4px;
+ font-size:12px;
+ margin-bottom:22px;
+}
+h1{
+ font-family:Georgia,serif;
+ font-size:clamp(48px,7vw,86px);
+ line-height:1.04;
+ margin-bottom:22px;
+}
 h1 span{color:var(--gold)}
-.hero p{color:#d0d2d8;line-height:1.8;font-size:16px;max-width:540px}
-.actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
-.btn{padding:15px 25px;text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:1px;border:1px solid var(--gold);color:#111;background:var(--gold)}
-.btn.outline{background:transparent;color:var(--gold)}
+.hero p{
+ color:#d0d2d8;
+ line-height:1.8;
+ font-size:16px;
+ max-width:540px;
+}
+.actions{
+ display:flex;
+ gap:14px;
+ margin-top:30px;
+ flex-wrap:wrap;
+}
+.btn{
+ display:inline-block;
+ padding:15px 25px;
+ text-decoration:none;
+ font-size:12px;
+ font-weight:bold;
+ letter-spacing:1px;
+ border:1px solid var(--gold);
+ color:#111;
+ background:var(--gold);
+ transition:.3s;
+}
+.btn:hover{background:#fff;border-color:#fff}
+.btn.outline{
+ background:transparent;
+ color:var(--gold);
+}
 section{padding:75px 8%}
-.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px;gap:15px}
-.kicker{font-size:11px;letter-spacing:3px;color:var(--gold);margin-bottom:10px}
-h2{font-family:Georgia,serif;font-size:35px}
-.section-head p{color:var(--muted);font-size:13px}
-.movies{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.movie{background:#111927;border:1px solid #283142;overflow:hidden;transition:.3s}
-.movie:hover{transform:translateY(-6px);border-color:var(--gold)}
-.poster{height:270px;background-size:cover;background-position:center;position:relative}
-.poster:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#111927,transparent 65%)}
-.poster.one{background-image:url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80')}
-.poster.two{background-image:url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=80')}
-.poster.three{background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80')}
-.movie-info{padding:20px}
-.tag{color:var(--gold);font-size:10px;letter-spacing:2px}
-.movie h3{font-family:Georgia,serif;font-size:22px;margin:10px 0}
-.movie p{font-size:13px;line-height:1.6;color:var(--muted)}
-.movie a{display:inline-block;margin-top:17px;color:var(--gold);font-size:11px;text-decoration:none;letter-spacing:1px}
-.stories{background:#0c1320}
-.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.story{padding:25px;background:#121c2b;border:1px solid #293447}
-.story .number{font-family:Georgia,serif;color:var(--gold);font-size:32px}
-.story h3{font-family:Georgia,serif;margin:14px 0;font-size:21px}
-.story p{color:var(--muted);font-size:13px;line-height:1.7}
-.story a{display:inline-block;margin-top:17px;color:var(--gold);text-decoration:none;font-size:12px}
-.about{text-align:center;max-width:850px;margin:auto}
-.about p{color:var(--muted);line-height:1.9;margin-top:20px}
-footer{padding:35px 8%;background:#060a12;border-top:1px solid #252b37;text-align:center}
+.section-head{
+ text-align:center;
+ margin-bottom:35px;
+}
+.kicker{
+ font-size:11px;
+ letter-spacing:3px;
+ color:var(--gold);
+ margin-bottom:12px;
+}
+h2{
+ font-family:Georgia,serif;
+ font-size:35px;
+}
+.section-head p{
+ color:var(--muted);
+ font-size:14px;
+ margin-top:12px;
+}
+.featured{
+ background:#0c1320;
+}
+.feature-card{
+ max-width:900px;
+ margin:auto;
+ display:grid;
+ grid-template-columns:1.1fr 1fr;
+ background:#111927;
+ border:1px solid #b58b45;
+ overflow:hidden;
+}
+.feature-card img{
+ width:100%;
+ height:100%;
+ min-height:300px;
+ object-fit:cover;
+}
+.feature-info{
+ padding:35px;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+}
+.tag{
+ color:var(--gold);
+ font-size:11px;
+ letter-spacing:2px;
+ margin-bottom:15px;
+}
+.feature-info h3{
+ font-family:Georgia,serif;
+ font-size:30px;
+ margin-bottom:16px;
+}
+.feature-info p{
+ color:var(--muted);
+ line-height:1.8;
+ font-size:14px;
+}
+.feature-info .btn{
+ align-self:flex-start;
+ margin-top:22px;
+}
+.about{
+ text-align:center;
+ max-width:850px;
+ margin:auto;
+}
+.about p{
+ color:var(--muted);
+ line-height:1.9;
+ margin-top:20px;
+}
+.why{
+ background:#0c1320;
+}
+.why-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+ max-width:1050px;
+ margin:35px auto 0;
+}
+.why-card{
+ padding:30px 22px;
+ background:#121c2b;
+ border:1px solid #293447;
+ text-align:center;
+}
+.why-card h3{
+ color:var(--gold);
+ font-family:Georgia,serif;
+ margin-bottom:14px;
+ font-size:21px;
+}
+.why-card p{
+ color:var(--muted);
+ font-size:13px;
+ line-height:1.8;
+}
+.coming{
+ text-align:center;
+ background:
+ linear-gradient(rgba(8,13,24,.9),rgba(8,13,24,.95)),
+ url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1400&q=80') center/cover;
+}
+.coming p{
+ color:var(--muted);
+ margin-top:18px;
+ line-height:1.8;
+}
+.coming .btn{margin-top:25px}
+footer{
+ padding:35px 8%;
+ background:#060a12;
+ border-top:1px solid #252b37;
+ text-align:center;
+}
 footer .logo{margin-bottom:15px}
-footer p{color:var(--muted);font-size:12px;line-height:2}
-footer a{color:var(--gold);text-decoration:none;margin:0 8px}
+footer p{
+ color:var(--muted);
+ font-size:12px;
+ line-height:2.3;
+}
+footer a{
+ color:var(--gold);
+ text-decoration:none;
+ margin:0 7px;
+}
+footer a:hover{color:white}
 @media(max-width:750px){
-header{padding:0 5%;height:auto;min-height:70px;flex-wrap:wrap;padding-top:15px;padding-bottom:15px;gap:14px}
-nav{gap:13px;flex-wrap:wrap}
-nav a{font-size:10px}
-.hero{min-height:530px;padding:60px 7%}
-.movies,.story-grid{grid-template-columns:1fr}
-.poster{height:240px}
-section{padding:55px 7%}
-.section-head{align-items:start;flex-direction:column}
+ header{justify-content:center;text-align:center}
+ nav{justify-content:center;gap:14px}
+ nav a{font-size:11px}
+ .hero{min-height:500px;padding:55px 7%}
+ section{padding:55px 7%}
+ .feature-card{grid-template-columns:1fr}
+ .feature-card img{height:230px;min-height:0}
+ .feature-info{padding:25px}
+ .why-grid{grid-template-columns:1fr}
+ h2{font-size:29px}
 }
 </style>
 </head>
-<body> 
-  <a href="ai-movies.html">AI MOVIES</a>
- <header>
-<nav>
-<a href="ai-movies.html">AI MOVIES</a>
-</header> 
+
+<body>
+
 <header>
-<div class="logo">ARYAN FICTION</div>
-<nav>
-<a href="#home">HOME</a>
-<a href="#movies">AI MOVIES</a>
-<a href="#stories">STORIES</a>
-<a href="#about">ABOUT</a>
-</nav>
+ <div class="logo">ARYAN FICTION</div>
+ <nav>
+  <a href="index.html">HOME</a>
+  <a href="ai-movies.html" class="movie-menu-btn">🎬 EXPLORE ALL MOVIES</a>
+  <a href="#about">ABOUT</a>
+  <a href="contact.html">CONTACT</a>
+ </nav>
 </header>
 
 <main>
+
 <section class="hero" id="home">
-<div class="hero-content">
-<div class="eyebrow">WELCOME TO A NEW UNIVERSE</div>
-<h1>ENTER THE<br><span>UNKNOWN</span></h1>
-<p>Har kahani ek nayi duniya hai. Discover thrilling Hindi fantasy stories, cinematic AI movies, time travel adventures and unforgettable characters.</p>
-<div class="actions">
-<a class="btn" href="#movies">EXPLORE MOVIES</a>
-<a class="btn outline" href="#stories">READ STORIES</a>
-</div>
-</div>
+ <div class="hero-content">
+  <div class="eyebrow">WELCOME TO A NEW UNIVERSE</div>
+  <h1>ENTER THE<br><span>UNKNOWN</span></h1>
+  <p>
+   Har kahani ek nayi duniya hai. Discover thrilling Hindi fantasy stories,
+   cinematic AI movies, time travel adventures and unforgettable characters.
+  </p>
+  <div class="actions">
+   <a class="btn" href="ai-movies.html">EXPLORE ALL MOVIES</a>
+   <a class="btn outline" href="#featured">WATCH FEATURED MOVIE</a>
+  </div>
+ </div>
 </section>
 
-<section id="movies">
-<div class="section-head">
-<div><div class="kicker">THE CINEMATIC UNIVERSE</div><h2>Featured AI Movies</h2></div>
-<p>Stories beyond imagination.</p>
-</div>
-<div class="movies">
+<section class="featured" id="featured">
+ <div class="section-head">
+  <div class="kicker">OUR FEATURED CINEMATIC STORY</div>
+  <h2>Featured Movie</h2>
+  <p>One journey. Two worlds. An unforgettable adventure.</p>
+ </div>
 
-<article class="movie">
-<div class="poster one" style="background-image:url('https://img.youtube.com/vi/zTZv5KFz9mc/maxresdefault.jpg');background-size:cover;background-position:center;"></div>
-<div class="movie-info">
-<div class="tag">ARYAN FICTION • TIME TRAVEL</div>
-<h3>ARYAN – MYRA</h3>
-<p>An epic time travel adventure. A modern pilot enters an ancient kingdom and changes history forever.</p>
-<a href="https://youtu.be/zTZv5KFz9mc" target="_blank" rel="noopener noreferrer">▶ WATCH FULL MOVIE →</a>
-</div>
-</article>
+ <div class="feature-card">
+  <img
+   src="https://img.youtube.com/vi/zTZv5KFz9mc/maxresdefault.jpg"
+   alt="Aryan Myra time travel movie poster">
 
-<article class="movie">
-<div class="poster two"></div>
-<div class="movie-info"><div class="tag">SPACE • MYSTERY</div><h3>Beyond The Stars</h3><p>Enter a mysterious universe filled with secrets and adventure.</p><a href="#stories">DISCOVER STORY →</a></div>
-</article>
-<article class="movie">
-<div class="poster three"></div>
-<div class="movie-info"><div class="tag">ADVENTURE • ACTION</div><h3>The Forgotten Kingdom</h3><p>An epic world of ancient kingdoms, courage and destiny.</p><a href="#stories">DISCOVER STORY →</a></div>
-</article>
-</div>
-</section>
-
-<section class="stories" id="stories">
-<div class="section-head">
-<div><div class="kicker">READ • IMAGINE • EXPERIENCE</div><h2>Explore Stories</h2></div>
-<p>Your next adventure begins here.</p>
-</div>
-<div class="story-grid">
-<article class="story"><div class="number">01</div><h3>Time Travel</h3><p>Travel through different eras and discover worlds hidden in time.</p><a href="#about">EXPLORE →</a></article>
-<article class="story"><div class="number">02</div><h3>Horror & Mystery</h3><p>Uncover dark secrets, mysterious places and thrilling mysteries.</p><a href="#about">EXPLORE →</a></article>
-<article class="story"><div class="number">03</div><h3>Fantasy & Action</h3><p>Meet legendary heroes and experience unforgettable adventures.</p><a href="#about">EXPLORE →</a></article>
-</div>
+  <div class="feature-info">
+   <div class="tag">ARYAN FICTION • TIME TRAVEL</div>
+   <h3>ARYAN – MYRA</h3>
+   <p>
+    A modern pilot travels thousands of years into the past,
+    enters an ancient kingdom and changes history forever.
+    Experience an epic journey of adventure, love and courage.
+   </p>
+   <a class="btn"
+      href="https://youtu.be/zTZv5KFz9mc"
+      target="_blank"
+      rel="noopener noreferrer">
+      ▶ WATCH FULL MOVIE
+   </a>
+  </div>
+ </div>
 </section>
 
 <section id="about">
-<div class="about">
-<div class="kicker">OUR WORLD • OUR STORIES</div>
-<h2>About Aryan Fiction</h2>
-<p>Welcome to Aryan Fiction, a creative space for cinematic Hindi stories, imaginative adventures and AI movie experiences. Our goal is to bring extraordinary fictional worlds and unforgettable storytelling to life.</p>
-</div>
-</section>
-
-<section id="stories" class="stories-section">
-  <h2>EXPLORE OUR STORIES</h2>
-  <p>Discover amazing fictional worlds and cinematic adventures.</p>
-
-  <div class="story-grid">
-
-    <div class="story-card">
-      <h3>ARYAN – MYRA</h3>
-      <p>A modern pilot travels thousands of years into the past and enters a mysterious kingdom.</p>
-      <a href="https://youtu.be/zTZv5KFz9mc" target="_blank">Watch Movie →</a>
-    </div>
-
-    <div class="story-card">
-      <h3>TIME TRAVEL</h3>
-      <p>Explore mysterious journeys through different eras of history.</p>
-      <span>Coming Soon</span>
-    </div>
-
-    <div class="story-card">
-      <h3>FANTASY WORLD</h3>
-      <p>Discover magical kingdoms, powerful enemies and unforgettable adventures.</p>
-      <span>Coming Soon</span>
-    </div>
-
-  </div>
-</section>
-
-<style>
-.stories-section {
-  padding: 60px 20px;
-  text-align: center;
-  background: #080d19;
-  color: white;
-}
-.stories-section h2 {
-  color: #d9b45b;
-  font-size: 30px;
-}
-.stories-section p {
-  color: #c7cedb;
-  line-height: 1.7;
-}
-.story-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-  gap: 22px;
-  max-width: 1100px;
-  margin: 30px auto;
-}
-.story-card {
-  background: #111a2b;
-  border: 1px solid #c9a44c;
-  border-radius: 12px;
-  padding: 25px;
-}
-.story-card h3 {
-  color: #d9b45b;
-}
-.story-card a {
-  color: #d9b45b;
-  text-decoration: none;
-  display: inline-block;
-  margin-top: 15px;
-}
-.story-card span {
-  color: #d9b45b;
-  display: inline-block;
-  margin-top: 15px;
-}
-</style>
-
-<style>
-.aryan-extra {
-  background: #071426;
-  color: #fff;
-  padding: 55px 20px;
-  text-align: center;
-  font-family: Arial, sans-serif;
-}
-.aryan-extra h2 {
-  color: #d9ad55;
-  font-size: 28px;
-  margin-bottom: 18px;
-}
-.aryan-extra p {
-  color: #c5ccda;
-  line-height: 1.8;
-  max-width: 750px;
-  margin: 12px auto;
-}
-.aryan-boxes {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 18px;
-  margin: 30px auto;
-  max-width: 950px;
-}
-.aryan-box {
-  background: #10233d;
-  border: 1px solid #b58b45;
-  border-radius: 12px;
-  padding: 22px;
-  flex: 1 1 190px;
-  max-width: 260px;
-}
-.aryan-box h3 {
-  color: #e2b85e;
-}
-.aryan-subscribe {
-  display: inline-block;
-  margin-top: 20px;
-  padding: 13px 27px;
-  background: #c99b45;
-  color: #071426;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 6px;
-}
-</style>
-
-<section class="aryan-extra">
-
-  <h2>ABOUT ARYAN FICTION</h2>
-
+ <div class="about">
+  <div class="kicker">OUR WORLD • OUR STORIES</div>
+  <h2>About Aryan Fiction</h2>
   <p>
-    Welcome to ARYAN FICTION – a world of imagination,
-    adventure and cinematic storytelling. We bring you
-    exciting AI movies, fantasy adventures, time travel
-    stories and emotional journeys.
+   Welcome to Aryan Fiction, a creative space for cinematic Hindi stories,
+   imaginative adventures and AI movie experiences. Our goal is to bring
+   extraordinary fictional worlds and unforgettable storytelling to life.
   </p>
+ </div>
+</section>
 
-  <h2>WHY WATCH ARYAN FICTION?</h2>
+<section class="why">
+ <div class="section-head">
+  <div class="kicker">DISCOVER OUR UNIVERSE</div>
+  <h2>Why Watch Aryan Fiction?</h2>
+  <p>Stories that take your imagination beyond limits.</p>
+ </div>
 
-  <div class="aryan-boxes">
-    <div class="aryan-box">
-      <h3>TIME TRAVEL</h3>
-      <p>Explore mysterious worlds across different eras.</p>
-    </div>
-
-    <div class="aryan-box">
-      <h3>FANTASY</h3>
-      <p>Experience kings, kingdoms and extraordinary adventures.</p>
-    </div>
-
-    <div class="aryan-box">
-      <h3>EMOTIONAL STORIES</h3>
-      <p>Stories filled with love, friendship and unforgettable moments.</p>
-    </div>
+ <div class="why-grid">
+  <div class="why-card">
+   <h3>TIME TRAVEL</h3>
+   <p>Travel through different eras and explore mysterious worlds.</p>
   </div>
 
-  <h2>COMING SOON</h2>
-  <p>
-    New cinematic adventures are on the way.
-    Stay connected with ARYAN FICTION for our upcoming movies!
-  </p>
+  <div class="why-card">
+   <h3>FANTASY & ACTION</h3>
+   <p>Experience ancient kingdoms, powerful enemies and thrilling adventures.</p>
+  </div>
 
-  <h2>JOIN OUR JOURNEY</h2>
-  <p>
-    If you love fantasy movies and unique stories,
-    subscribe to our YouTube channel and become part of our journey.
-  </p>
-
-  <a class="aryan-subscribe"
-     href="https://www.youtube.com/"
-     target="_blank">
-     VISIT YOUTUBE
-  </a>
-
+  <div class="why-card">
+   <h3>EMOTIONAL STORIES</h3>
+   <p>Discover stories filled with love, friendship and unforgettable moments.</p>
+  </div>
+ </div>
 </section>
 
+<section class="coming">
+ <div class="kicker">THE NEXT ADVENTURE AWAITS</div>
+ <h2>COMING SOON</h2>
+ <p>
+  New cinematic adventures are on the way.<br>
+  Stay connected with ARYAN FICTION for upcoming movies!
+ </p>
+ <a class="btn" href="ai-movies.html">EXPLORE OUR MOVIES</a>
+</section>
+
+</main>
 
 <footer>
-<div class="logo">ARYAN FICTION</div>
-<p>हर कहानी में एक नई दुनिया...</p>
+ <div class="logo">ARYAN FICTION</div>
+ <p>हर कहानी में एक नई दुनिया...</p>
 
-
-<p>
-  <a href="#home">Home</a> |
-  <a href="#movies">AI Movies</a> |
-  <a href="#stories">Stories</a> |
+ <p>
+  <a href="index.html">Home</a> |
+  <a href="ai-movies.html">AI Movies</a> |
   <a href="about.html">About Us</a> |
   <a href="contact.html">Contact Us</a> |
   <a href="privacy.html">Privacy Policy</a> |
   <a href="disclaimer.html">Disclaimer</a> |
   <a href="terms.html">Terms & Conditions</a>
-</p>
+ </p>
 
-<p>© 2026 Aryan Fiction. All rights reserved.</p>
+ <p>© 2026 Aryan Fiction. All rights reserved.</p>
 </footer>
+
 </body>
 </html>
+
