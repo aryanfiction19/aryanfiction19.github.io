@@ -4,135 +4,345 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Watch Hindi fantasy, time travel, adventure and emotional movies on ARYAN FICTION.">
-<title>Movie Details | ARYAN FICTION</title>
+
+<title>ARYAN FICTION | AI Movies & Hindi Stories</title>
+<meta name="description" content="Watch AI-generated fantasy movies, time travel stories, emotional Hindi films and cinematic adventures on ARYAN FICTION.">
+<meta name="keywords" content="AI movies, Hindi AI movies, time travel story, fantasy movies, Hindi stories, ARYAN FICTION">
+<meta name="author" content="ARYAN FICTION">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aryanfiction19.github.io/movie.html">
+
+<meta property="og:type" content="video.movie">
+<meta property="og:site_name" content="ARYAN FICTION">
+<meta property="og:title" content="ARYAN FICTION - AI Movies">
+<meta property="og:description" content="Explore cinematic Hindi AI movies and fantasy stories.">
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#080b13;color:white;font-family:Arial,sans-serif;line-height:1.7}
-header{background:#111827;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid #d5a83e}
-.logo{font-size:24px;font-weight:bold;color:#e5b94e;letter-spacing:2px}
-nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
-.container{max-width:1000px;margin:auto;padding:35px 20px}
-.back{color:#e5b94e;text-decoration:none;display:inline-block;margin-bottom:22px}
-h1{color:#e5b94e;font-size:30px;line-height:1.5;margin-bottom:20px}
-.video{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
-.content{background:#121927;border:1px solid #30394b;border-radius:12px;padding:25px;margin-top:25px}
-h2{color:#e5b94e;margin-bottom:12px;font-size:22px}
-p{color:#d0d3dc;margin-bottom:15px}
-.watch{display:inline-block;background:#d5a83e;color:#111;text-decoration:none;font-weight:bold;padding:10px 20px;border-radius:5px;margin-top:10px}
-footer{text-align:center;background:#05070c;padding:28px;color:#aaa;margin-top:40px}
-footer a{color:#e5b94e;text-decoration:none;margin:7px}
-@media(max-width:600px){header{justify-content:center;gap:12px;text-align:center}nav a{margin:5px 8px}h1{font-size:24px}}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ background:#070b16;
+ color:#fff;
+ font-family:Arial,Helvetica,sans-serif;
+ line-height:1.7;
+}
+a{text-decoration:none;color:inherit}
+header{
+ background:#0b1222;
+ border-bottom:1px solid #b58a35;
+ padding:18px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:15px;
+}
+.logo{
+ color:#e7b84e;
+ font-size:25px;
+ font-weight:900;
+ letter-spacing:2px;
+}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-size:14px;color:#ddd}
+nav a:hover{color:#e7b84e}
+.hero{
+ text-align:center;
+ padding:55px 20px 35px;
+ background:radial-gradient(ellipse at top,#263451 0%,#101a30 45%,#070b16 100%);
+}
+.hero h1{
+ font-size:36px;
+ color:#e7b84e;
+ margin-bottom:10px;
+}
+.hero p{color:#c6cbd5}
+.container{max-width:1050px;margin:auto;padding:30px 20px}
+.player{
+ background:#111b2d;
+ border:1px solid #35425a;
+ border-radius:14px;
+ overflow:hidden;
+ box-shadow:0 10px 35px #0008;
+}
+.video{
+ position:relative;
+ width:100%;
+ padding-bottom:56.25%;
+ background:#000;
+}
+.video iframe{
+ position:absolute;
+ width:100%;
+ height:100%;
+ border:0;
+}
+.movie-info{padding:25px}
+.tag{
+ display:inline-block;
+ background:#342916;
+ color:#e7b84e;
+ padding:5px 12px;
+ border-radius:20px;
+ font-size:12px;
+ margin-bottom:12px;
+}
+h2{color:#e7b84e;margin:25px 0 12px;font-size:24px}
+.movie-info h2{margin:0 0 12px;font-size:27px}
+p{color:#cbd0da;margin-bottom:12px}
+.details{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+ gap:12px;
+ margin-top:22px;
+}
+.detail{
+ background:#111b2d;
+ border:1px solid #29364c;
+ border-radius:9px;
+ padding:15px;
+}
+.detail strong{display:block;color:#e7b84e;font-size:13px}
+.detail span{color:#ddd;font-size:14px}
+.button{
+ display:inline-block;
+ background:#d6a63c;
+ color:#101522;
+ font-weight:bold;
+ padding:12px 22px;
+ border-radius:6px;
+ margin:12px 10px 0 0;
+}
+.button:hover{background:#f1c65f}
+.secondary{background:#26344d;color:#fff}
+.section{
+ background:#0e1728;
+ border:1px solid #26364e;
+ border-radius:12px;
+ padding:24px;
+ margin-top:25px;
+}
+.creator{
+ display:flex;
+ align-items:center;
+ gap:18px;
+ flex-wrap:wrap;
+}
+.creator-icon{
+ width:65px;height:65px;
+ border-radius:50%;
+ background:#26344d;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ color:#e7b84e;
+ font-size:25px;
+ font-weight:bold;
+}
+footer{
+ margin-top:45px;
+ padding:30px 15px;
+ text-align:center;
+ background:#0b1222;
+ border-top:1px solid #29364c;
+}
+footer a{color:#e7b84e;margin:7px;font-size:13px}
+footer p{font-size:13px;margin-top:12px}
+@media(max-width:600px){
+ .hero h1{font-size:27px}
+ header{justify-content:center}
+ nav{justify-content:center;gap:13px}
+ .movie-info{padding:18px}
+ .movie-info h2{font-size:22px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">ARYAN FICTION</div>
-<nav>
-<a href="index.html">HOME</a>
-<a href="ai-movies.html">AI MOVIES</a>
-<a href="about.html">ABOUT</a>
-<a href="contact.html">CONTACT</a>
-</nav>
+ <a class="logo" href="index.html">ARYAN FICTION</a>
+ <nav>
+  <a href="index.html">HOME</a>
+  <a href="ai-movies.html">ALL MOVIES</a>
+  <a href="about.html">ABOUT</a>
+  <a href="contact.html">CONTACT</a>
+ </nav>
 </header>
 
-<main class="container">
-<a class="back" href="ai-movies.html">← Back to All Movies</a>
-<h1 id="movieTitle">Movie Details</h1>
-
-<iframe id="movieVideo" class="video"
-src=""
-title="ARYAN FICTION Movie"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-allowfullscreen></iframe>
-
-<section class="content">
-<h2>About This Movie</h2>
-<p id="movieDescription"></p>
-<h2>Movie Information</h2>
-<p id="movieInfo"></p>
-<a id="watchButton" class="watch" href="#" target="_blank" rel="noopener">▶ WATCH ON YOUTUBE</a>
+<section class="hero">
+ <h1>ENTER THE WORLD OF CINEMA</h1>
+ <p>Fantasy • Time Travel • Adventure • Emotional Stories</p>
 </section>
+
+<main class="container">
+
+ <div class="player">
+  <div class="video">
+   <iframe id="moviePlayer"
+    src=""
+    title="ARYAN FICTION Movie Player"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+   </iframe>
+  </div>
+
+  <div class="movie-info">
+   <span class="tag" id="movieCategory">AI CINEMA</span>
+   <h2 id="movieTitle">Loading Movie...</h2>
+   <p id="movieDescription"></p>
+   <a id="youtubeButton" class="button" href="#" target="_blank" rel="noopener">WATCH ON YOUTUBE ↗</a>
+   <a class="button secondary" href="ai-movies.html">EXPLORE MORE MOVIES</a>
+
+   <div class="details">
+    <div class="detail">
+     <strong>CHANNEL</strong>
+     <span>ARYAN FICTION</span>
+    </div>
+    <div class="detail">
+     <strong>CONTENT TYPE</strong>
+     <span>AI Cinematic Story</span>
+    </div>
+    <div class="detail">
+     <strong>LANGUAGE</strong>
+     <span>Hindi</span>
+    </div>
+    <div class="detail">
+     <strong>GENRE</strong>
+     <span id="movieGenre">Fantasy & Drama</span>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <section class="section">
+  <h2>ABOUT THIS MOVIE</h2>
+  <p id="movieAbout"></p>
+  <p>
+   This movie is presented by ARYAN FICTION as part of its collection
+   of cinematic Hindi stories. The movie's original video is available
+   on our official YouTube channel.
+  </p>
+ </section>
+
+ <section class="section">
+  <h2>ABOUT ARYAN FICTION</h2>
+  <div class="creator">
+   <div class="creator-icon">AF</div>
+   <div>
+    <h3>ARYAN FICTION</h3>
+    <p>Hindi cinematic stories, fantasy adventures and AI movie experiences.</p>
+    <a class="button" href="https://www.youtube.com/@aryanfiction" target="_blank" rel="noopener">VISIT OUR CHANNEL ↗</a>
+   </div>
+  </div>
+ </section>
+
+ <section class="section">
+  <h2>DISCOVER MORE STORIES</h2>
+  <p>Explore more fantasy adventures, emotional stories and cinematic experiences.</p>
+  <a class="button" href="ai-movies.html">VIEW ALL MOVIES →</a>
+ </section>
+
 </main>
 
 <footer>
-<p>© 2026 ARYAN FICTION. All Rights Reserved.</p>
-<a href="index.html">Home</a>
-<a href="ai-movies.html">AI Movies</a>
-<a href="privacy.html">Privacy Policy</a>
-<a href="contact.html">Contact</a>
+ <a href="index.html">Home</a>
+ <a href="ai-movies.html">AI Movies</a>
+ <a href="about.html">About</a>
+ <a href="contact.html">Contact</a>
+ <a href="privacy.html">Privacy Policy</a>
+ <a href="disclaimer.html">Disclaimer</a>
+ <a href="terms.html">Terms</a>
+ <p>© 2026 ARYAN FICTION. All Rights Reserved.</p>
 </footer>
 
 <script>
 const movies = {
-"1":{
-title:"गरीब इंजीनियर पहुँच गया 5500 साल अतीत में! 😱",
-id:"xkW31XBoouA",
-description:"एक गरीब इंजीनियर की जिंदगी उस समय पूरी तरह बदल जाती है, जब वह अचानक हजारों साल पुराने युग में पहुँच जाता है। एक अनजान दुनिया, रहस्यमयी घटनाएँ और ऐसा सफर जिसकी उसने कभी कल्पना भी नहीं की थी।",
-info:"श्रेणी: टाइम ट्रैवल, फैंटेसी और एडवेंचर | भाषा: हिंदी"
-},
-"2":{
-title:"जिस लड़की के लिए वो मरने तक दौड़ता रहा, उसी से आखिरी बार मिल भी नहीं पाया",
-id:"9F2gqQO7TUM",
-description:"एक भावुक प्रेम कहानी, जिसमें प्यार, इंतजार और अधूरी मुलाकात का दर्द देखने को मिलता है। क्या किस्मत दो दिलों को आखिरी बार मिलने का मौका देगी?",
-info:"श्रेणी: रोमांस और इमोशनल ड्रामा | भाषा: हिंदी"
-},
-"3":{
-title:"जिस दिन वो लौटी, उसकी जगह कोई और ले चुका था! 💔",
-id:"ULsFx7tXvHw",
-description:"कभी-कभी जिंदगी में वापसी इतनी देर से होती है कि सब कुछ बदल चुका होता है। यह कहानी प्यार, रिश्तों और दिल टूटने की भावनाओं को सामने लाती है।",
-info:"श्रेणी: रोमांस और इमोशनल ड्रामा | भाषा: हिंदी"
-},
-"4":{
-title:"2026 का लड़का अपनी Thar लेकर पहुंच गया हजारों साल पुराने राजा के युग में 😱",
-id:"CPifaJZR01A",
-description:"आधुनिक दुनिया का एक लड़का अपनी Thar के साथ अचानक राजा-महाराजाओं के पुराने युग में पहुँच जाता है। आधुनिक तकनीक और प्राचीन राजशाही के बीच शुरू होता है एक अनोखा रोमांच।",
-info:"श्रेणी: टाइम ट्रैवल, फैंटेसी और एडवेंचर | भाषा: हिंदी"
-},
-"5":{
-title:"राजकुमारी की 4 शर्तें",
-id:"rTtYJxYqBBk",
-description:"एक राजकुमारी की चार अनोखी शर्तें एक ऐसी कहानी की शुरुआत करती हैं, जहाँ रिश्तों, समझदारी और किस्मत की परीक्षा होती है।",
-info:"श्रेणी: राजशाही, फैंटेसी और ड्रामा | भाषा: हिंदी"
-},
-"6":{
-title:"महेंद्र गुप्त और ठग की बेटी",
-id:"tw6vD_--rds",
-description:"महेंद्र गुप्त और एक ठग की बेटी से जुड़ी यह कहानी रहस्य, रिश्तों और अप्रत्याशित घटनाओं से भरी है।",
-info:"श्रेणी: हिंदी कहानी और ड्रामा | भाषा: हिंदी"
-},
-"7":{
-title:"राजा के हंस को खा गई बहू 😱 फिर बुआजी ने जो चाल चली, सब हैरान रह गए",
-id:"2xirMkmSFFs",
-description:"राजा के हंस से जुड़ी एक अजीब घटना के बाद परिवार में ऐसा मोड़ आता है, जिसकी किसी ने उम्मीद नहीं की थी। फिर बुआजी अपनी चाल चलती हैं।",
-info:"श्रेणी: पारिवारिक कहानी और मनोरंजन | भाषा: हिंदी"
-},
-"8":{
-title:"रानी क्यों सभी राजकुमारों के सिर कटवा देती थी? | रहस्यमयी हिंदी कहानी",
-id:"tBDMOjNo28c",
-description:"एक रहस्यमयी रानी और उसके खौफनाक फैसलों के पीछे आखिर क्या राज छिपा है? जानिए इस रहस्यमयी राजमहल की कहानी।",
-info:"श्रेणी: रहस्य, राजशाही और हिंदी कहानी | भाषा: हिंदी"
-}
+ "1":{
+  id:"xkW31XBoouA",
+  title:"गरीब इंजीनियर पहुँच गया 5500 साल अतीत में! 😱",
+  category:"TIME TRAVEL",
+  genre:"Fantasy & Adventure",
+  description:"एक गरीब इंजीनियर और 5500 साल पुराने अतीत की दुनिया पर आधारित एक रोमांचक हिंदी सिनेमैटिक कहानी।",
+  about:"यह कहानी समय यात्रा, प्राचीन युग और एक अनजान दुनिया में पहुँचने के रोमांचक विचार पर आधारित है। जानिए इस सफर में क्या होता है।"
+ },
+ "2":{
+  id:"9F2gqQO7TUM",
+  title:"जिस लड़की के लिए वो मरने तक दौड़ता रहा, उसी से आखिरी बार मिल भी नहीं पाया",
+  category:"EMOTIONAL STORY",
+  genre:"Romance & Drama",
+  description:"प्यार, इंतजार और अधूरी मुलाकात की भावनात्मक कहानी।",
+  about:"यह कहानी एक ऐसे रिश्ते और मुलाकात की भावना को सामने लाती है, जिसका अंत दर्शकों के मन में कई सवाल छोड़ सकता है।"
+ },
+ "3":{
+  id:"ULsFx7tXvHw",
+  title:"जिस दिन वो लौटी, उसकी जगह कोई और ले चुका था! 💔",
+  category:"EMOTIONAL STORY",
+  genre:"Drama & Romance",
+  description:"वापसी, रिश्तों और बदलती जिंदगी पर आधारित एक भावनात्मक कहानी।",
+  about:"कभी-कभी समय के साथ जिंदगी इतनी बदल जाती है कि लौटने पर पहले जैसी जगह नहीं मिलती। इसी भाव पर आधारित यह कहानी देखें।"
+ },
+ "4":{
+  id:"CPifaJZR01A",
+  title:"2026 का लड़का अपनी Thar लेकर पहुंच गया हजारों साल पुराने राजा के युग में 😱",
+  category:"TIME TRAVEL",
+  genre:"Fantasy & Adventure",
+  description:"आधुनिक समय का एक लड़का अपनी Thar के साथ हजारों साल पुराने राजाओं के युग में पहुँच जाता है।",
+  about:"आधुनिक दुनिया और प्राचीन राजशाही के बीच का अनोखा अंतर इस कहानी को एक रोमांचक सिनेमैटिक सफर बनाता है।"
+ },
+ "5":{
+  id:"rTtYJxYqBBk",
+  title:"राजकुमारी की 4 शर्तें",
+  category:"ROYAL STORY",
+  genre:"Fantasy & Drama",
+  description:"एक राजकुमारी और उसकी चार अनोखी शर्तों पर आधारित हिंदी कहानी।",
+  about:"राजमहल, राजकुमारी और चार शर्तों के इर्द-गिर्द बुनी गई इस कहानी में आगे क्या होता है, जानने के लिए पूरी फिल्म देखें।"
+ },
+ "6":{
+  id:"tw6vD_--rds",
+  title:"महेंद्र गुप्त और ठग की बेटी",
+  category:"HINDI STORY",
+  genre:"Drama & Adventure",
+  description:"महेंद्र गुप्त और ठग की बेटी के किरदारों पर आधारित एक हिंदी कहानी।",
+  about:"इस कहानी में महेंद्र गुप्त और ठग की बेटी के नाम से जुड़े घटनाक्रम को सिनेमैटिक अंदाज में प्रस्तुत किया गया है।"
+ },
+ "7":{
+  id:"2xirMkmSFFs",
+  title:"राजा के हंस को खा गई बहू 😱 फिर बुआजी ने जो चाल चली, सब हैरान रह गए",
+  category:"FAMILY STORY",
+  genre:"Drama & Comedy",
+  description:"राजा के हंस और बहू से जुड़ी एक अनोखी घटना के बाद बुआजी की चाल कहानी में नया मोड़ लाती है।",
+  about:"परिवार, एक अनोखी घटना और बुआजी की चाल पर आधारित इस कहानी में आगे क्या होता है, पूरी फिल्म में देखें।"
+ },
+ "8":{
+  id:"tBDMOjNo28c",
+  title:"रानी क्यों सभी राजकुमारों के सिर कटवा देती थी? | रहस्यमयी हिंदी कहानी",
+  category:"MYSTERY STORY",
+  genre:"Mystery & Fantasy",
+  description:"एक रहस्यमयी रानी और राजकुमारों से जुड़ा सवाल इस कहानी का केंद्र है।",
+  about:"रानी के फैसलों के पीछे क्या रहस्य है? इस रहस्यमयी हिंदी कहानी में इसका जवाब जानने के लिए पूरी फिल्म देखें।"
+ }
 };
 
 const params = new URLSearchParams(window.location.search);
-const movie = movies[params.get("id")];
+const id = params.get("id") || "1";
+const movie = movies[id];
 
 if(movie){
  document.title = movie.title + " | ARYAN FICTION";
  document.getElementById("movieTitle").textContent = movie.title;
+ document.getElementById("movieCategory").textContent = movie.category;
+ document.getElementById("movieGenre").textContent = movie.genre;
  document.getElementById("movieDescription").textContent = movie.description;
- document.getElementById("movieInfo").textContent = movie.info;
- document.getElementById("movieVideo").src = "https://www.youtube-nocookie.com/embed/" + movie.id;
- document.getElementById("watchButton").href = "https://youtu.be/" + movie.id;
+ document.getElementById("movieAbout").textContent = movie.about;
+ document.getElementById("moviePlayer").src =
+  "https://www.youtube-nocookie.com/embed/" + movie.id;
+ document.getElementById("youtubeButton").href =
+  "https://www.youtube.com/watch?v=" + movie.id;
 }else{
- document.getElementById("movieTitle").textContent = "Movie Not Found";
- document.getElementById("movieDescription").textContent = "यह फिल्म नहीं मिली। कृपया सभी फिल्मों की लिस्ट देखें।";
- document.getElementById("movieInfo").textContent = "";
- document.getElementById("movieVideo").style.display = "none";
- document.getElementById("watchButton").style.display = "none";
+ document.querySelector("main").innerHTML =
+  '<section class="section"><h2>Movie Not Found</h2><p>This movie could not be found.</p><a class="button" href="ai-movies.html">BACK TO ALL MOVIES</a></section>';
 }
 </script>
+
 </body>
 </html>
