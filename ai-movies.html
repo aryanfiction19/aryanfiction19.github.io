@@ -1,144 +1,391 @@
 
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ARYAN FICTION - Watch Hindi AI Movies, Time Travel, Fantasy, Adventure and Emotional Stories.">
-<meta name="robots" content="index, follow">
-<title>AI Movies | ARYAN FICTION</title>
+
+<title>AI Movies - ARYAN FICTION | Hindi Fantasy & Time Travel Movies</title>
+
+<meta name="description" content="Explore ARYAN FICTION original Hindi AI-assisted fantasy, time travel, adventure, mystery and emotional movies. Discover stories and watch films.">
+
+<meta name="keywords" content="Aryan Fiction, Hindi AI Movies, Time Travel Movies, Fantasy Stories, Hindi Movies, Adventure Stories">
+
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://aryanfiction19.github.io/ai-movies.html">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{scroll-behavior:smooth}
+
 body{
- background:#080b13;
- color:#fff;
- font-family:Arial,sans-serif;
- line-height:1.7;
+background:#080b13;
+color:#fff;
+font-family:Arial,sans-serif;
+line-height:1.7;
 }
+
+a{text-decoration:none}
+
 header{
- background:#101522;
- border-bottom:1px solid #c99b3b;
- padding:18px 7%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- flex-wrap:wrap;
- gap:15px;
+background:#0c1220;
+border-bottom:1px solid #b88b35;
+padding:17px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:100;
+flex-wrap:wrap;
+gap:15px;
 }
+
 .logo{
- color:#e5b94e;
- font-size:25px;
- font-weight:bold;
- letter-spacing:2px;
+font-size:25px;
+font-weight:900;
+letter-spacing:2px;
+color:#e9bb50;
 }
+
+nav{
+display:flex;
+gap:22px;
+flex-wrap:wrap;
+}
+
 nav a{
- color:#fff;
- text-decoration:none;
- margin-left:20px;
- font-size:14px;
+color:#ddd;
+font-size:13px;
+font-weight:bold;
 }
-nav a:hover{color:#e5b94e}
+
+nav a:hover{color:#e9bb50}
+
+nav .active{color:#e9bb50}
+
 .hero{
- text-align:center;
- padding:65px 20px;
- background:linear-gradient(135deg,#101b32,#080b13);
- border-bottom:1px solid #252c3b;
+min-height:390px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:65px 20px;
+background:
+linear-gradient(90deg,rgba(4,7,15,.96),rgba(9,15,30,.78)),
+url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+border-bottom:1px solid #392d18;
 }
+
+.hero-content{max-width:850px}
+
+.hero-label{
+color:#e9bb50;
+font-size:13px;
+letter-spacing:4px;
+font-weight:bold;
+margin-bottom:14px;
+}
+
 .hero h1{
- color:#e5b94e;
- font-size:42px;
- margin-bottom:10px;
+font-size:48px;
+line-height:1.2;
+margin-bottom:17px;
+color:#f5d47e;
 }
-.hero p{color:#c4c7d0;font-size:16px}
+
+.hero p{
+color:#d3d5df;
+font-size:17px;
+max-width:680px;
+margin:auto;
+}
+
+.hero-btn{
+display:inline-block;
+margin-top:25px;
+background:#d6a83f;
+color:#101010;
+padding:12px 26px;
+border-radius:5px;
+font-weight:bold;
+}
+
+.hero-btn:hover{background:#ffe08b}
+
 .container{
- max-width:1200px;
- margin:auto;
- padding:45px 20px;
+max-width:1200px;
+margin:auto;
+padding:50px 22px;
 }
-.section-title{
- color:#e5b94e;
- font-size:27px;
- margin-bottom:25px;
- border-left:4px solid #e5b94e;
- padding-left:13px;
+
+.intro{
+text-align:center;
+max-width:850px;
+margin:0 auto 45px;
 }
-.movies{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
- gap:25px;
+
+.intro h2{
+font-size:29px;
+color:#e9bb50;
+margin-bottom:12px;
 }
-.movie{
- background:#121927;
- border:1px solid #283348;
- border-radius:12px;
- overflow:hidden;
- transition:.3s;
+
+.intro p{color:#bfc5d1}
+
+.section-heading{
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+margin-bottom:25px;
 }
-.movie:hover{
- transform:translateY(-5px);
- border-color:#d5a83e;
- box-shadow:0 10px 30px #0008;
+
+.section-heading h2{
+font-size:27px;
+color:#e9bb50;
+border-left:4px solid #d6a83f;
+padding-left:13px;
 }
+
+.search-box{
+width:100%;
+max-width:330px;
+padding:12px 15px;
+border:1px solid #39465d;
+border-radius:6px;
+background:#111a2a;
+color:white;
+font-size:14px;
+outline:none;
+}
+
+.search-box:focus{border-color:#e9bb50}
+
+.movie-grid{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:25px;
+}
+
+.movie-card{
+background:#111a29;
+border:1px solid #29364a;
+border-radius:12px;
+overflow:hidden;
+transition:transform .25s,border-color .25s;
+}
+
+.movie-card:hover{
+transform:translateY(-5px);
+border-color:#d6a83f;
+}
+
+.poster-wrap{
+position:relative;
+overflow:hidden;
+background:#070a10;
+}
+
 .poster{
- display:block;
- width:100%;
- aspect-ratio:16/9;
- object-fit:cover;
- background:#080b13;
+display:block;
+width:100%;
+aspect-ratio:16/9;
+object-fit:cover;
+transition:transform .3s;
 }
-.movie-content{padding:20px}
-.movie h2{
- font-size:18px;
- color:#f0c65b;
- margin-bottom:12px;
- line-height:1.5;
+
+.movie-card:hover .poster{transform:scale(1.04)}
+
+.movie-number{
+position:absolute;
+top:12px;
+left:12px;
+background:#d6a83f;
+color:#111;
+padding:4px 11px;
+border-radius:4px;
+font-size:12px;
+font-weight:bold;
 }
-.movie p{
- color:#c4c9d4;
- font-size:14px;
- margin-bottom:17px;
+
+.movie-body{padding:20px}
+
+.category{
+display:inline-block;
+font-size:11px;
+color:#eac45f;
+border:1px solid #665126;
+padding:3px 9px;
+border-radius:20px;
+margin-bottom:12px;
 }
-.watch{
- display:inline-block;
- background:#d5a83e;
- color:#101010;
- text-decoration:none;
- font-weight:bold;
- padding:9px 18px;
- border-radius:5px;
- font-size:14px;
+
+.movie-body h3{
+font-size:17px;
+line-height:1.5;
+color:#f5d47e;
+margin-bottom:12px;
 }
-.watch:hover{background:#ffe08a}
-.about{
- background:#111827;
- border:1px solid #283348;
- border-radius:12px;
- padding:28px;
- margin-top:50px;
+
+.movie-body p{
+font-size:13px;
+color:#bfc6d2;
+margin-bottom:18px;
+min-height:80px;
 }
-.about h2{color:#e5b94e;margin-bottom:12px}
-.about p{color:#c4c9d4}
+
+.movie-button{
+display:block;
+text-align:center;
+background:linear-gradient(90deg,#c79531,#f0c75d);
+color:#101010;
+font-size:13px;
+font-weight:900;
+padding:11px;
+border-radius:5px;
+}
+
+.movie-button:hover{background:#ffe18c}
+
+.no-results{
+display:none;
+text-align:center;
+padding:35px;
+color:#ddd;
+}
+
+.about-section{
+margin-top:65px;
+background:linear-gradient(135deg,#111b2b,#10121c);
+border:1px solid #343c4a;
+border-radius:12px;
+padding:35px;
+}
+
+.about-section h2{
+color:#e9bb50;
+font-size:26px;
+margin-bottom:15px;
+}
+
+.about-section p{
+color:#c2c8d2;
+margin-bottom:12px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
+margin-top:25px;
+}
+
+.feature{
+background:#0b1220;
+border:1px solid #30394b;
+padding:20px;
+border-radius:8px;
+}
+
+.feature h3{
+color:#e9bb50;
+font-size:16px;
+margin-bottom:8px;
+}
+
+.feature p{font-size:13px;margin:0}
+
+.subscribe{
+margin-top:35px;
+padding:35px 20px;
+text-align:center;
+background:#151d2c;
+border:1px solid #594624;
+border-radius:10px;
+}
+
+.subscribe h2{color:#e9bb50;margin-bottom:10px}
+
+.subscribe p{color:#c4c8d2}
+
+.subscribe-btn{
+display:inline-block;
+background:#d6a83f;
+color:#111;
+padding:11px 24px;
+border-radius:5px;
+font-weight:bold;
+margin-top:17px;
+}
+
 footer{
- background:#05070c;
- border-top:1px solid #30303a;
- text-align:center;
- padding:30px 15px;
- color:#aaa;
- margin-top:50px;
- font-size:14px;
+background:#05070d;
+border-top:1px solid #332b1b;
+padding:35px 20px;
+text-align:center;
 }
-footer a{
- color:#e5b94e;
- text-decoration:none;
- margin:7px;
- display:inline-block;
+
+.footer-logo{
+color:#e9bb50;
+font-size:23px;
+font-weight:bold;
+letter-spacing:2px;
+margin-bottom:10px;
 }
+
+footer p{
+font-size:13px;
+color:#999;
+margin-bottom:15px;
+}
+
+.footer-links{
+display:flex;
+justify-content:center;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.footer-links a{
+color:#d5b45e;
+font-size:13px;
+}
+
+.copyright{
+margin-top:22px;
+font-size:12px;
+color:#777;
+}
+
+@media(max-width:900px){
+.movie-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
 @media(max-width:600px){
- header{justify-content:center;text-align:center}
- nav a{margin:5px 8px;display:inline-block}
- .hero h1{font-size:30px}
- .section-title{font-size:23px}
+header{justify-content:center;text-align:center}
+nav{justify-content:center;gap:13px}
+nav a{font-size:11px}
+.hero{min-height:320px}
+.hero h1{font-size:34px}
+.hero p{font-size:14px}
+.container{padding:35px 15px}
+.movie-grid{grid-template-columns:1fr}
+.section-heading{align-items:stretch}
+.section-heading h2{font-size:23px}
+.search-box{max-width:none}
+.movie-body p{min-height:0}
+.features{grid-template-columns:1fr}
+.about-section{padding:23px}
 }
 </style>
 </head>
@@ -146,143 +393,243 @@ footer a{
 <body>
 
 <header>
- <div class="logo">ARYAN FICTION</div>
- <nav>
-  <a href="index.html">HOME</a>
-  <a href="ai-movies.html">AI MOVIES</a>
-  <a href="about.html">ABOUT</a>
-  <a href="contact.html">CONTACT</a>
- </nav>
+<a href="index.html" class="logo">ARYAN FICTION</a>
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="ai-movies.html" class="active">AI MOVIES</a>
+<a href="about.html">ABOUT</a>
+<a href="contact.html">CONTACT</a>
+</nav>
 </header>
 
 <section class="hero">
- <h1>🎬 AI MOVIES</h1>
- <p>Enter a World of Imagination, Fantasy & Adventure</p>
+<div class="hero-content">
+<div class="hero-label">WELCOME TO ARYAN FICTION</div>
+<h1>ENTER THE WORLD OF AI MOVIES</h1>
+<p>
+Discover extraordinary Hindi stories filled with time travel,
+fantasy, mystery, adventure and unforgettable emotions.
+</p>
+<a href="#all-movies" class="hero-btn">EXPLORE ALL MOVIES ↓</a>
+</div>
 </section>
 
 <main class="container">
 
-<h2 class="section-title">Explore Our Movies</h2>
+<section class="intro">
+<h2>Stories Beyond Imagination</h2>
+<p>
+Welcome to ARYAN FICTION, a creative storytelling platform.
+Explore our collection of Hindi cinematic stories and discover
+worlds where imagination meets adventure.
+</p>
+</section>
 
-<div class="movies">
+<section id="all-movies">
 
-<article class="movie">
-<a href="https://youtu.be/xkW31XBoouA" target="_blank">
-<img class="poster" src="https://img.youtube.com/vi/xkW31XBoouA/hqdefault.jpg" alt="गरीब इंजीनियर 5500 साल अतीत में" loading="lazy">
-</a>
-<div class="movie-content">
-<h2>1. गरीब इंजीनियर पहुँच गया 5500 साल अतीत में! 😱</h2>
-<p>एक गरीब इंजीनियर की जिंदगी उस समय पूरी तरह बदल जाती है, जब वह अचानक हजारों साल पुराने युग में पहुँच जाता है। एक अनजान दुनिया और ऐसा सफर जिसकी उसने कभी कल्पना भी नहीं की थी।</p>
-<a class="watch" href="https://youtu.be/xkW31XBoouA" target="_blank">▶ WATCH MOVIE</a>
+<div class="section-heading">
+<h2>🎬 ALL AI MOVIES</h2>
+<input
+type="search"
+id="movieSearch"
+class="search-box"
+placeholder="Search your favourite movie..."
+aria-label="Search movies">
+</div>
+
+<div class="movie-grid" id="movieGrid">
+
+<article class="movie-card">
+<div class="poster-wrap">
+<img class="poster" src="https://img.youtube.com/vi/xkW31XBoouA/maxresdefault.jpg" alt="गरीब इंजीनियर 5500 साल अतीत में" loading="lazy">
+<span class="movie-number">MOVIE 01</span>
+</div>
+<div class="movie-body">
+<span class="category">TIME TRAVEL</span>
+<h3>गरीब इंजीनियर पहुँच गया 5500 साल अतीत में! 😱</h3>
+<p>एक गरीब इंजीनियर अचानक हजारों साल पुराने युग में पहुँच जाता है। एक अनजान दुनिया, रहस्यमयी घटनाएँ और ऐसा सफर जिसकी उसने कभी कल्पना भी नहीं की थी।</p>
+<a class="movie-button" href="movie.html?id=1">EXPLORE MOVIE →</a>
 </div>
 </article>
 
-<article class="movie">
-<a href="https://youtu.be/9F2gqQO7TUM" target="_blank">
-<img class="poster" src="https://img.youtube.com/vi/9F2gqQO7TUM/hqdefault.jpg" alt="अधूरी प्रेम कहानी" loading="lazy">
-</a>
-<div class="movie-content">
-<h2>2. जिस लड़की के लिए वो मरने तक दौड़ता रहा, उसी से आखिरी बार मिल भी नहीं पाया</h2>
-<p>एक भावुक प्रेम कहानी, जिसमें प्यार, इंतजार और अधूरी मुलाकात का दर्द देखने को मिलता है। क्या किस्मत दो दिलों को आखिरी बार मिलने का मौका देगी?</p>
-<a class="watch" href="https://youtu.be/9F2gqQO7TUM" target="_blank">▶ WATCH MOVIE</a>
+<article class="movie-card">
+<div class="poster-wrap">
+<img class="poster" src="https://img.youtube.com/vi/9F2gqQO7TUM/maxresdefault.jpg" alt="अधूरी प्रेम कहानी" loading="lazy">
+<span class="movie-number">MOVIE 02</span>
+</div>
+<div class="movie-body">
+<span class="category">EMOTIONAL STORY</span>
+<h3>जिस लड़की के लिए वो मरने तक दौड़ता रहा, उसी से आखिरी बार मिल भी नहीं पाया</h3>
+<p>एक भावुक प्रेम कहानी, जिसमें प्यार, इंतजार और अधूरी मुलाकात का दर्द देखने को मिलता है।</p>
+<a class="movie-button" href="movie.html?id=2">EXPLORE MOVIE →</a>
 </div>
 </article>
 
-<article class="movie">
-<a href="https://youtu.be/ULsFx7tXvHw" target="_blank">
-<img class="poster" src="https://img.youtube.com/vi/ULsFx7tXvHw/hqdefault.jpg" alt="जिस दिन वो लौटी" loading="lazy">
-</a>
-<div class="movie-content">
-<h2>3. जिस दिन वो लौटी, उसकी जगह कोई और ले चुका था! 💔</h2>
-<p>कभी-कभी जिंदगी में वापसी इतनी देर से होती है कि सब कुछ बदल चुका होता है। यह कहानी प्यार, रिश्तों और दिल टूटने की भावनाओं को सामने लाती है।</p>
-<a class="watch" href="https://youtu.be/ULsFx7tXvHw" target="_blank">▶ WATCH MOVIE</a>
+<article class="movie-card">
+<div class="poster-wrap">
+<img class="poster" src="https://img.youtube.com/vi/ULsFx7tXvHw/maxresdefault.jpg" alt="जिस दिन वो लौटी" loading="lazy">
+<span class="movie-number">MOVIE 03</span>
+</div>
+<div class="movie-body">
+<span class="category">ROMANCE & DRAMA</span>
+<h3>जिस दिन वो लौटी, उसकी जगह कोई और ले चुका था! 💔</h3>
+<p>कभी-कभी जिंदगी में वापसी इतनी देर से होती है कि सब कुछ बदल चुका होता है। प्यार और रिश्तों की एक भावुक कहानी।</p>
+<a class="movie-button" href="movie.html?id=3">EXPLORE MOVIE →</a>
 </div>
 </article>
 
-<article class="movie">
-<a href="https://youtu.be/CPifaJZR01A" target="_blank">
-<img class="poster" src="https://img.youtube.com/vi/CPifaJZR01A/hqdefault.jpg" alt="Thar और राजा का युग" loading="lazy">
-</a>
-<div class="movie-content">
-<h2>4. 2026 का लड़का अपनी Thar लेकर पहुंच गया हजारों साल पुराने राजा के युग में 😱</h2>
-<p>आधुनिक दुनिया का एक लड़का अपनी Thar के साथ अचानक राजा-महाराजाओं के पुराने युग में पहुँच जाता है। आधुनिक तकनीक और प्राचीन राजशाही के बीच शुरू होता है एक अनोखा रोमांच।</p>
-<a class="watch" href="https://youtu.be/CPifaJZR01A" target="_blank">▶ WATCH MOVIE</a>
+<article class="movie-card">
+<div class="poster-wrap">
+<img class="poster" src="https://img.youtube.com/vi/CPifaJZR01A/maxresdefault.jpg" alt="Thar और राजा का युग" loading="lazy">
+<span class="movie-number">MOVIE 04</span>
+</div>
+<div class="movie-body">
+<span class="category">FANTASY & ADVENTURE</span>
+<h3>2026 का लड़का अपनी Thar लेकर पहुंच गया हजारों साल पुराने राजा के युग में 😱</h3>
+<p>आधुनिक दुनिया का एक लड़का अपनी Thar के साथ अचानक राजा-महाराजाओं के पुराने युग में पहुँच जाता है।</p>
+<a class="movie-button" href="movie.html?id=4">EXPLORE MOVIE →</a>
 </div>
 </article>
 
-<article class="movie">
-<a href="https://youtu.be/rTtYJxYqBBk" target="_blank">
-<img class="poster" src="https://img.youtube.com/vi/rTtYJxYqBBk/hqdefault.jpg" alt="राजकुमारी की चार शर्तें" loading="lazy">
-</a>
-<div class="movie-content">
-<h2>5. राजकुमारी की 4 शर्तें</h2>
+<article class="movie-card">
+<div class="poster-wrap">
+<img class="poster" src="https://img.youtube.com/vi/rTtYJxYqBBk/maxresdefault.jpg" alt="राजकुमारी की चार शर्तें" loading="lazy">
+<span class="movie-number">MOVIE 05</span>
+</div>
+<div class="movie-body">
+<span class="category">ROYAL FANTASY</span>
+<h3>राजकुमारी की 4 शर्तें</h3>
 <p>एक राजकुमारी की चार अनोखी शर्तें एक ऐसी कहानी की शुरुआत करती हैं, जहाँ रिश्तों, समझदारी और किस्मत की परीक्षा होती है।</p>
-<a class="watch" href="https://youtu.be/rTtYJxYqBBk" target="_blank">▶ WATCH MOVIE</a>
+<a class="movie-button" href="movie.html?id=5">EXPLORE MOVIE →</a>
 </div>
 </article>
 
-<article class="movie">
-<a href="https://youtu.be/tw6vD_--rds" target="_blank">
-<img class="poster" src="https://img.youtube.com/vi/tw6vD_--rds/hqdefault.jpg" alt="महेंद्र गुप्त और ठग की बेटी" loading="lazy">
-</a>
-<div class="movie-content">
-<h2>6. महेंद्र गुप्त और ठग की बेटी</h2>
+<article class="movie-card">
+<div class="poster-wrap">
+<img class="poster" src="https://img.youtube.com/vi/tw6vD_--rds/maxresdefault.jpg" alt="महेंद्र गुप्त और ठग की बेटी" loading="lazy">
+<span class="movie-number">MOVIE 06</span>
+</div>
+<div class="movie-body">
+<span class="category">HINDI STORY</span>
+<h3>महेंद्र गुप्त और ठग की बेटी</h3>
 <p>महेंद्र गुप्त और एक ठग की बेटी से जुड़ी यह कहानी रहस्य, रिश्तों और अप्रत्याशित घटनाओं से भरी है।</p>
-<a class="watch" href="https://youtu.be/tw6vD_--rds" target="_blank">▶ WATCH MOVIE</a>
+<a class="movie-button" href="movie.html?id=6">EXPLORE MOVIE →</a>
 </div>
 </article>
 
-<article class="movie">
-<a href="https://youtu.be/2xirMkmSFFs" target="_blank">
-<img class="poster" src="https://img.youtube.com/vi/2xirMkmSFFs/hqdefault.jpg" alt="राजा का हंस" loading="lazy">
-</a>
-<div class="movie-content">
-<h2>7. राजा के हंस को खा गई बहू 😱 फिर बुआजी ने जो चाल चली, सब हैरान रह गए</h2>
-<p>राजा के हंस से जुड़ी एक अजीब घटना के बाद परिवार में ऐसा मोड़ आता है, जिसकी किसी ने उम्मीद नहीं की थी। फिर बुआजी अपनी चाल चलती हैं।</p>
-<a class="watch" href="https://youtu.be/2xirMkmSFFs" target="_blank">▶ WATCH MOVIE</a>
+<article class="movie-card">
+<div class="poster-wrap">
+<img class="poster" src="https://img.youtube.com/vi/2xirMkmSFFs/maxresdefault.jpg" alt="राजा का हंस" loading="lazy">
+<span class="movie-number">MOVIE 07</span>
+</div>
+<div class="movie-body">
+<span class="category">FAMILY STORY</span>
+<h3>राजा के हंस को खा गई बहू 😱 फिर बुआजी ने जो चाल चली, सब हैरान रह गए</h3>
+<p>राजा के हंस से जुड़ी एक अजीब घटना के बाद परिवार में ऐसा मोड़ आता है, जिसकी किसी ने उम्मीद नहीं की थी।</p>
+<a class="movie-button" href="movie.html?id=7">EXPLORE MOVIE →</a>
 </div>
 </article>
 
-<article class="movie">
-<a href="https://youtu.be/tBDMOjNo28c" target="_blank">
-<img class="poster" src="https://img.youtube.com/vi/tBDMOjNo28c/hqdefault.jpg" alt="रहस्यमयी रानी" loading="lazy">
-</a>
-<div class="movie-content">
-<h2>8. रानी क्यों सभी राजकुमारों के सिर कटवा देती थी? | रहस्यमयी हिंदी कहानी</h2>
+<article class="movie-card">
+<div class="poster-wrap">
+<img class="poster" src="https://img.youtube.com/vi/tBDMOjNo28c/maxresdefault.jpg" alt="रहस्यमयी रानी" loading="lazy">
+<span class="movie-number">MOVIE 08</span>
+</div>
+<div class="movie-body">
+<span class="category">MYSTERY & ROYAL STORY</span>
+<h3>रानी क्यों सभी राजकुमारों के सिर कटवा देती थी? | रहस्यमयी हिंदी कहानी</h3>
 <p>एक रहस्यमयी रानी और उसके खौफनाक फैसलों के पीछे आखिर क्या राज छिपा है? जानिए इस रहस्यमयी राजमहल की कहानी।</p>
-<a class="watch" href="https://youtu.be/tBDMOjNo28c" target="_blank">▶ WATCH MOVIE</a>
+<a class="movie-button" href="movie.html?id=8">EXPLORE MOVIE →</a>
 </div>
 </article>
 
 </div>
 
-<section class="about">
+<div class="no-results" id="noResults">
+<h3>कोई फिल्म नहीं मिली।</h3>
+<p>दूसरे नाम से सर्च करके देखें।</p>
+</div>
+
+</section>
+
+<section class="about-section">
 <h2>About ARYAN FICTION</h2>
 <p>
-ARYAN FICTION is a creative storytelling platform where imagination
-meets entertainment. We bring fantasy, time travel, adventure,
-mystery and emotional Hindi stories to life through cinematic AI-assisted
-video production.
+ARYAN FICTION is an independent creative storytelling platform
+focused on Hindi entertainment, fantasy, adventure, mystery,
+time travel and emotional stories.
 </p>
 <p>
-Explore our collection of original stories and enjoy a new world
-of imagination with every movie.
+Our movies use creative storytelling and AI-assisted production
+to bring imaginative fictional worlds to viewers.
+Explore our collection and discover stories created to entertain
+and inspire.
 </p>
+
+<div class="features">
+<div class="feature">
+<h3>TIME TRAVEL</h3>
+<p>Explore fictional journeys through different eras and worlds.</p>
+</div>
+<div class="feature">
+<h3>FANTASY & ADVENTURE</h3>
+<p>Discover imaginative kingdoms, exciting adventures and mysteries.</p>
+</div>
+<div class="feature">
+<h3>EMOTIONAL STORIES</h3>
+<p>Experience fictional stories about love, relationships and life.</p>
+</div>
+</div>
+</section>
+
+<section class="subscribe">
+<h2>MORE STORIES. MORE ADVENTURES.</h2>
+<p>Explore our movies and follow ARYAN FICTION for more original stories.</p>
+<a class="subscribe-btn" href="https://www.youtube.com/@ARYANFICTION" target="_blank" rel="noopener">VISIT OUR YOUTUBE CHANNEL</a>
 </section>
 
 </main>
 
 <footer>
-<p>© 2026 ARYAN FICTION. All Rights Reserved.</p>
-<div>
+<div class="footer-logo">ARYAN FICTION</div>
+<p>Stories Beyond Imagination</p>
+
+<div class="footer-links">
 <a href="index.html">Home</a>
-<a href="about.html">About</a>
+<a href="ai-movies.html">AI Movies</a>
+<a href="about.html">About Us</a>
 <a href="contact.html">Contact</a>
 <a href="privacy.html">Privacy Policy</a>
 <a href="disclaimer.html">Disclaimer</a>
-<a href="terms.html">Terms</a>
+<a href="terms.html">Terms & Conditions</a>
+</div>
+
+<div class="copyright">
+© 2026 ARYAN FICTION. All Rights Reserved.
 </div>
 </footer>
 
+<script>
+const searchBox = document.getElementById("movieSearch");
+const movieCards = document.querySelectorAll(".movie-card");
+const noResults = document.getElementById("noResults");
+
+searchBox.addEventListener("input", function(){
+const search = this.value.toLowerCase().trim();
+let visible = 0;
+
+movieCards.forEach(function(card){
+const text = card.innerText.toLowerCase();
+const match = text.includes(search);
+card.style.display = match ? "" : "none";
+if(match) visible++;
+});
+
+noResults.style.display = visible === 0 ? "block" : "none";
+});
+</script>
+
 </body>
 </html>
+
