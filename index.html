@@ -1,700 +1,802 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<head><link rel="canonical" href="https://aryanfiction19.github.io/">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>ARYAN FICTION | Original Stories, Fantasy & Cinematic Worlds</title>
-<meta name="description" content="Enter ARYAN FICTION, a cinematic storytelling universe featuring original fantasy, mystery, horror, romance, adventure and Hindi AI movies.">
+<title>ARYAN FICTION | Enter The World Beyond Imagination</title>
+<meta name="description" content="Enter ARYAN FICTION, a cinematic universe of fantasy, mystery, science fiction, adventure and original stories. Discover extraordinary worlds and unforgettable stories.">
 <meta name="robots" content="index, follow">
-<meta name="author" content="ARYAN FICTION">
 <link rel="canonical" href="https://aryanfiction19.github.io/">
 
+<meta property="og:title" content="ARYAN FICTION | Beyond Imagination">
+<meta property="og:description" content="Enter the unknown. Discover extraordinary cinematic worlds and original stories.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ARYAN FICTION | Enter Another World">
-<meta property="og:description" content="Discover original fictional worlds, mysterious stories and cinematic adventures.">
 <meta property="og:url" content="https://aryanfiction19.github.io/">
-<meta property="og:image" content="https://img.youtube.com/vi/zTZv5KFz9mc/maxresdefault.jpg">
-<meta name="theme-color" content="#08090d">
 
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"WebSite",
-  "name":"ARYAN FICTION",
-  "url":"https://aryanfiction19.github.io/",
-  "description":"An entertainment platform for original fictional stories and cinematic experiences.",
-  "publisher":{
-    "@type":"Organization",
-    "name":"ARYAN FICTION"
-  }
-}
-</script>
+<meta name="theme-color" content="#090609">
 
 <style>
-:root{
- --bg:#08090d;
- --panel:#11141c;
- --gold:#e9b95b;
- --gold2:#a97929;
- --white:#f5f2ec;
- --muted:#a8a8b0;
- --border:rgba(233,185,91,.22);
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+ --red:#e50920;
+ --gold:#e6b75b;
+ --black:#080609;
+ --muted:#aaa2a5;
 }
+
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
- background:var(--bg);
- color:var(--white);
- font-family:Arial,Helvetica,sans-serif;
- line-height:1.7;
+ background:#080609;
+ color:#fff;
+ font-family:Inter,Arial,sans-serif;
  overflow-x:hidden;
 }
 a{text-decoration:none;color:inherit}
 button{font:inherit}
-.container{width:min(1160px,92%);margin:auto}
-.gold{color:var(--gold)}
-.topline{
- height:3px;
- background:linear-gradient(90deg,#62451e,var(--gold),#fff0b8,var(--gold2));
+
+body:before{
+ content:"";
+ position:fixed;
+ inset:0;
+ z-index:-2;
+ pointer-events:none;
+ background:
+ radial-gradient(ellipse at 50% 20%,rgba(139,0,20,.25),transparent 48%),
+ radial-gradient(ellipse at 10% 70%,rgba(104,0,20,.16),transparent 40%),
+ linear-gradient(135deg,#080609,#12070b 48%,#070609);
 }
+
+body:after{
+ content:"";
+ position:fixed;
+ inset:0;
+ z-index:-1;
+ pointer-events:none;
+ opacity:.16;
+ background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+}
+
+.top-line{
+ height:3px;
+ background:linear-gradient(90deg,transparent,var(--red),var(--gold),var(--red),transparent);
+ box-shadow:0 0 20px var(--red);
+}
+
 header{
  position:sticky;
  top:0;
- z-index:50;
- background:rgba(8,9,13,.94);
- backdrop-filter:blur(16px);
- border-bottom:1px solid var(--border);
+ z-index:100;
+ background:rgba(8,6,9,.91);
+ backdrop-filter:blur(18px);
+ border-bottom:1px solid rgba(230,183,91,.18);
 }
+
 .nav{
- min-height:78px;
+ max-width:1250px;
+ margin:auto;
+ padding:19px 25px;
  display:flex;
+ align-items:center;
  justify-content:space-between;
- align-items:center;
- gap:20px;
-}
-.brand{
- font-size:25px;
- font-weight:900;
- letter-spacing:3px;
- color:var(--gold);
- white-space:nowrap;
-}
-.brand span{color:white}
-.navlinks{
- display:flex;
  gap:25px;
+}
+
+.logo{
+ font-family:Cinzel,serif;
+ font-size:23px;
+ font-weight:900;
+ letter-spacing:2px;
+ color:#fff;
+}
+.logo span{color:var(--red);text-shadow:0 0 18px #e50920}
+
+.nav-links{
+ display:flex;
+ gap:27px;
  align-items:center;
- flex-wrap:wrap;
+ font-size:11px;
+ font-weight:800;
+ letter-spacing:1.5px;
+ text-transform:uppercase;
+ color:#d2cbd0;
 }
-.navlinks a{
- font-size:12px;
- font-weight:bold;
+.nav-links a{transition:.25s}
+.nav-links a:hover{color:var(--gold)}
+
+.nav-button{
+ padding:11px 19px;
+ background:linear-gradient(135deg,#a80019,#e50920);
+ border:1px solid #ff5364;
+ font-size:10px;
+ font-weight:900;
  letter-spacing:1px;
- color:#ddd;
- transition:.25s;
+ text-transform:uppercase;
+ box-shadow:0 0 20px rgba(229,9,32,.25);
 }
-.navlinks a:hover{color:var(--gold)}
-.navlinks .nav-cta{
- border:1px solid var(--gold);
- color:var(--gold);
- padding:10px 15px;
- border-radius:3px;
-}
+
 .hero{
- min-height:670px;
+ min-height:760px;
  position:relative;
  display:flex;
  align-items:center;
  overflow:hidden;
+ isolation:isolate;
  background:
- radial-gradient(ellipse at 75% 45%,rgba(160,106,35,.24),transparent 38%),
- radial-gradient(ellipse at 15% 80%,rgba(30,53,88,.38),transparent 42%),
- linear-gradient(110deg,#08090d 10%,#111521 60%,#08090d);
+ linear-gradient(90deg,rgba(5,4,7,.97) 0%,rgba(8,5,8,.84) 48%,rgba(8,5,8,.35) 100%),
+ linear-gradient(0deg,#080609 0%,transparent 42%,rgba(0,0,0,.15)),
+ radial-gradient(ellipse at 75% 40%,rgba(186,0,30,.42),transparent 48%),
+ linear-gradient(125deg,#16070c,#26070e 50%,#090609);
 }
+
 .hero:before{
  content:"";
  position:absolute;
- inset:0;
- opacity:.15;
- background-image:
- linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
- linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
- background-size:65px 65px;
- mask-image:linear-gradient(to right,black,transparent);
+ width:700px;
+ height:700px;
+ right:-100px;
+ top:0;
+ border-radius:50%;
+ background:radial-gradient(circle,rgba(220,0,40,.18),transparent 65%);
+ filter:blur(25px);
+ animation:pulse 5s infinite alternate;
+ z-index:-1;
 }
+
 .hero:after{
  content:"";
  position:absolute;
- width:440px;height:440px;
- right:5%;top:14%;
- border:1px solid rgba(233,185,91,.22);
- border-radius:50%;
- box-shadow:0 0 90px rgba(233,185,91,.08),inset 0 0 90px rgba(233,185,91,.08);
+ inset:0;
+ pointer-events:none;
+ background:
+ linear-gradient(110deg,transparent 45%,rgba(255,0,40,.08) 50%,transparent 56%),
+ repeating-linear-gradient(125deg,transparent 0 90px,rgba(255,255,255,.015) 91px 92px);
 }
-.hero-content{
+
+.hero-inner{
+ width:100%;
+ max-width:1250px;
+ margin:auto;
+ padding:110px 25px 130px;
  position:relative;
  z-index:2;
- max-width:740px;
- padding:100px 0 115px;
 }
+
 .eyebrow{
- color:var(--gold);
- font-size:12px;
- font-weight:bold;
- letter-spacing:5px;
- margin-bottom:20px;
-}
-.hero h1{
- font-size:clamp(48px,8vw,94px);
- line-height:1.02;
- letter-spacing:-3px;
- font-weight:900;
- margin-bottom:25px;
-}
-.hero h1 span{
- color:var(--gold);
- display:block;
- text-shadow:0 0 35px rgba(233,185,91,.15);
-}
-.hero p{
- max-width:610px;
- color:#c2c4ca;
- font-size:17px;
- margin-bottom:32px;
-}
-.actions{display:flex;gap:14px;flex-wrap:wrap}
-.btn{
- display:inline-flex;
- align-items:center;
- justify-content:center;
- padding:14px 23px;
- font-size:12px;
- font-weight:900;
- letter-spacing:1.2px;
- border:1px solid var(--gold);
- transition:.25s;
-}
-.btn-primary{background:var(--gold);color:#101014}
-.btn-primary:hover{background:#f8d58c;transform:translateY(-3px)}
-.btn-outline{color:var(--gold);background:transparent}
-.btn-outline:hover{background:var(--gold);color:#111}
-.hero-note{
- margin-top:55px;
  display:flex;
  align-items:center;
  gap:12px;
- color:#92939a;
- font-size:11px;
- letter-spacing:2px;
-}
-.hero-note:before{
- content:"";
- height:1px;width:45px;background:var(--gold);
-}
-.section{padding:90px 0}
-.section-dark{background:#0d1018}
-.section-heading{text-align:center;margin-bottom:45px}
-.kicker{
  color:var(--gold);
  font-size:11px;
+ font-weight:800;
+ letter-spacing:5px;
+ text-transform:uppercase;
+ margin-bottom:30px;
+}
+.eyebrow:before{
+ content:"";
+ width:45px;
+ height:1px;
+ background:var(--red);
+ box-shadow:0 0 12px var(--red);
+}
+
+.hero h1{
+ max-width:850px;
+ font-family:Cinzel,serif;
+ font-weight:900;
+ font-size:clamp(48px,8vw,105px);
+ line-height:1.02;
+ letter-spacing:-3px;
+ text-transform:uppercase;
+ text-shadow:0 5px 30px rgba(0,0,0,.8);
+}
+.hero h1 .red{
+ color:var(--red);
+ text-shadow:0 0 12px rgba(229,9,32,.65),0 0 45px rgba(229,9,32,.22);
+}
+.hero h1 .gold{
+ color:var(--gold);
+}
+
+.hero-description{
+ max-width:570px;
+ color:#c9c0c5;
+ line-height:1.9;
+ font-size:15px;
+ margin-top:27px;
+}
+
+.hero-actions{
+ display:flex;
+ flex-wrap:wrap;
+ gap:15px;
+ margin-top:38px;
+}
+
+.primary-btn,.secondary-btn{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ padding:17px 26px;
+ font-size:11px;
+ font-weight:900;
+ letter-spacing:1.5px;
+ text-transform:uppercase;
+ transition:.3s;
+}
+.primary-btn{
+ background:linear-gradient(135deg,#a50018,#ed102c);
+ border:1px solid #ff5364;
+ box-shadow:0 0 28px rgba(229,9,32,.3);
+}
+.primary-btn:hover{
+ transform:translateY(-4px);
+ box-shadow:0 0 40px rgba(229,9,32,.6);
+}
+.secondary-btn{
+ border:1px solid rgba(230,183,91,.6);
+ color:var(--gold);
+ background:rgba(0,0,0,.3);
+}
+.secondary-btn:hover{background:rgba(230,183,91,.12)}
+
+.hero-stamp{
+ position:absolute;
+ right:8%;
+ bottom:110px;
+ width:190px;
+ height:190px;
+ border:1px solid rgba(230,183,91,.4);
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ transform:rotate(-13deg);
+ color:var(--gold);
+ font-family:Cinzel,serif;
+ font-weight:800;
+ font-size:16px;
+ letter-spacing:3px;
+ box-shadow:0 0 35px rgba(230,183,91,.08),inset 0 0 35px rgba(230,183,91,.06);
+}
+.hero-stamp small{
+ display:block;
+ font-family:Inter,sans-serif;
+ font-size:9px;
  letter-spacing:4px;
- font-weight:bold;
- margin-bottom:12px;
+ margin-top:8px;
+ color:#fff;
+}
+
+.hero-bottom{
+ position:absolute;
+ bottom:0;
+ left:0;
+ right:0;
+ height:110px;
+ background:linear-gradient(transparent,#080609);
+}
+
+.section{
+ max-width:1250px;
+ margin:auto;
+ padding:100px 25px;
+}
+
+.section-heading{
+ margin-bottom:42px;
+}
+.section-heading .small{
+ color:var(--red);
+ font-size:10px;
+ font-weight:900;
+ letter-spacing:4px;
+ text-transform:uppercase;
+ margin-bottom:13px;
 }
 .section-heading h2{
- font-size:clamp(29px,4vw,45px);
+ font-family:Cinzel,serif;
+ font-size:clamp(28px,4vw,47px);
  line-height:1.2;
- margin-bottom:12px;
+ text-transform:uppercase;
 }
+.section-heading h2 span{color:var(--gold)}
 .section-heading p{
- max-width:680px;
- margin:auto;
+ margin-top:15px;
+ max-width:620px;
  color:var(--muted);
- font-size:15px;
+ line-height:1.8;
+ font-size:14px;
 }
+
 .featured{
  display:grid;
  grid-template-columns:1.1fr .9fr;
- background:var(--panel);
- border:1px solid var(--border);
+ background:linear-gradient(120deg,#16090e,#0d090c);
+ border:1px solid rgba(230,183,91,.25);
+ box-shadow:0 25px 80px rgba(0,0,0,.4);
  overflow:hidden;
 }
 .featured-image{
- min-height:370px;
+ min-height:430px;
  position:relative;
- background:#151b27;
+ overflow:hidden;
 }
 .featured-image img{
- width:100%;height:100%;
+ width:100%;
+ height:100%;
+ min-height:430px;
  object-fit:cover;
+ display:block;
+ filter:brightness(.8) contrast(1.15);
+ transition:.6s;
+}
+.featured:hover .featured-image img{
+ transform:scale(1.05);
+ filter:brightness(.95) contrast(1.1);
+}
+.featured-image:after{
+ content:"";
  position:absolute;
  inset:0;
+ background:linear-gradient(0deg,rgba(0,0,0,.6),transparent 65%);
 }
-.featured-copy{
- padding:45px;
+.featured-content{
+ padding:55px 45px;
  display:flex;
  flex-direction:column;
  justify-content:center;
 }
-.pill{
- color:var(--gold);
- border:1px solid var(--border);
+.tag{
  display:inline-block;
- padding:5px 11px;
- font-size:10px;
- letter-spacing:2px;
- width:max-content;
- margin-bottom:18px;
-}
-.featured-copy h3{
- font-size:34px;
- line-height:1.2;
- margin-bottom:17px;
-}
-.featured-copy p{color:var(--muted);margin-bottom:20px}
-.text-link{
+ align-self:flex-start;
+ padding:8px 12px;
  color:var(--gold);
- font-size:12px;
- font-weight:bold;
- letter-spacing:1px;
+ background:rgba(230,183,91,.08);
+ border:1px solid rgba(230,183,91,.3);
+ font-size:9px;
+ font-weight:900;
+ letter-spacing:2px;
+ text-transform:uppercase;
 }
-.text-link:hover{color:white}
-.story-intro{
+.featured-content h3{
+ font-family:Cinzel,serif;
+ font-size:clamp(27px,3vw,39px);
+ line-height:1.25;
+ margin:24px 0 17px;
+}
+.featured-content p{
+ color:#bcb2b8;
+ font-size:13px;
+ line-height:1.9;
+}
+.featured-content .primary-btn{
+ align-self:flex-start;
+ margin-top:28px;
+}
+
+.genre-grid{
  display:grid;
  grid-template-columns:repeat(3,1fr);
  gap:18px;
 }
-.story-card{
- background:linear-gradient(145deg,#151a25,#0c0f16);
- border:1px solid #252a35;
- padding:28px;
- min-height:230px;
- transition:.3s;
-}
-.story-card:hover{
- transform:translateY(-6px);
- border-color:var(--gold);
-}
-.story-number{
- color:var(--gold);
- font-size:12px;
- letter-spacing:3px;
- margin-bottom:24px;
-}
-.story-card h3{font-size:21px;margin-bottom:10px}
-.story-card p{font-size:14px;color:var(--muted);margin-bottom:18px}
-.category-grid{
- display:grid;
- grid-template-columns:repeat(5,1fr);
- gap:13px;
-}
-.category{
- min-height:180px;
- border:1px solid #282b35;
- background:linear-gradient(145deg,#181c27,#0e1017);
+.genre{
+ min-height:220px;
+ position:relative;
+ padding:30px;
  display:flex;
  flex-direction:column;
  justify-content:flex-end;
- padding:20px;
- transition:.3s;
+ overflow:hidden;
+ border:1px solid rgba(255,255,255,.1);
+ background:
+ radial-gradient(ellipse at 80% 10%,rgba(229,9,32,.2),transparent 60%),
+ linear-gradient(145deg,#1b1015,#0b090c);
+ transition:.35s;
 }
-.category:hover{
- border-color:var(--gold);
- background:linear-gradient(145deg,#292116,#11141c);
- transform:translateY(-5px);
+.genre:before{
+ content:"";
+ position:absolute;
+ width:120px;
+ height:120px;
+ top:-50px;
+ right:-30px;
+ border:1px solid rgba(230,183,91,.2);
+ transform:rotate(45deg);
 }
-.category .symbol{font-size:29px;margin-bottom:14px}
-.category h3{font-size:16px}
-.category p{font-size:11px;color:var(--muted);margin-top:5px}
+.genre:hover{
+ transform:translateY(-7px);
+ border-color:var(--red);
+ box-shadow:0 15px 40px rgba(229,9,32,.13);
+}
+.genre .number{
+ color:var(--red);
+ font-family:Cinzel,serif;
+ font-size:13px;
+ letter-spacing:3px;
+ margin-bottom:20px;
+}
+.genre h3{
+ font-family:Cinzel,serif;
+ font-size:21px;
+ color:var(--gold);
+ text-transform:uppercase;
+}
+.genre p{
+ color:#a9a0a5;
+ font-size:12px;
+ line-height:1.7;
+ margin-top:10px;
+}
+
+.original{
+ position:relative;
+ overflow:hidden;
+ border:1px solid rgba(229,9,32,.35);
+ padding:65px;
+ background:
+ radial-gradient(ellipse at 90% 30%,rgba(190,0,30,.3),transparent 45%),
+ linear-gradient(120deg,#18080d,#0b080b 70%);
+}
+.original:after{
+ content:"";
+ position:absolute;
+ right:-70px;
+ bottom:-180px;
+ width:380px;
+ height:380px;
+ border:1px solid rgba(230,183,91,.16);
+ border-radius:50%;
+ box-shadow:0 0 0 30px rgba(230,183,91,.025),0 0 0 60px rgba(230,183,91,.02);
+}
+.original h2{
+ position:relative;
+ z-index:1;
+ max-width:700px;
+ font-family:Cinzel,serif;
+ font-size:clamp(30px,5vw,54px);
+ line-height:1.2;
+ text-transform:uppercase;
+}
+.original h2 span{color:var(--red)}
+.original p{
+ position:relative;
+ z-index:1;
+ max-width:650px;
+ color:#c1b7bd;
+ line-height:1.9;
+ font-size:14px;
+ margin:20px 0 28px;
+}
+.original .primary-btn{position:relative;z-index:1}
+
 .about-grid{
  display:grid;
  grid-template-columns:1fr 1fr;
- gap:55px;
+ gap:60px;
  align-items:center;
 }
-.about-art{
+.about-mark{
  min-height:350px;
  display:flex;
  align-items:center;
  justify-content:center;
  background:
- radial-gradient(circle,rgba(233,185,91,.2),transparent 55%),
- linear-gradient(140deg,#1c2434,#0b0e16);
- border:1px solid var(--border);
- position:relative;
- overflow:hidden;
+ radial-gradient(circle,rgba(229,9,32,.2),transparent 60%),
+ linear-gradient(135deg,#1a080e,#090609);
+ border:1px solid rgba(230,183,91,.22);
 }
-.about-art:before,.about-art:after{
- content:"";
- position:absolute;
- width:240px;height:240px;
- border:1px solid rgba(233,185,91,.25);
- border-radius:50%;
+.about-mark strong{
+ font-family:Cinzel,serif;
+ font-size:clamp(40px,7vw,85px);
+ color:transparent;
+ -webkit-text-stroke:1px var(--gold);
+ text-shadow:0 0 30px rgba(229,9,32,.25);
+ letter-spacing:5px;
 }
-.about-art:after{width:310px;height:310px}
-.about-monogram{
- position:relative;
- z-index:1;
- font-size:70px;
- font-weight:900;
- color:var(--gold);
- letter-spacing:8px;
-}
-.about-copy h2{
- font-size:clamp(30px,4vw,43px);
+.about-text h2{
+ font-family:Cinzel,serif;
+ font-size:clamp(29px,4vw,44px);
+ text-transform:uppercase;
  line-height:1.2;
- margin:10px 0 20px;
 }
-.about-copy p{color:var(--muted);margin-bottom:16px}
-.values{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:15px;
- margin-top:25px;
+.about-text h2 span{color:var(--red)}
+.about-text p{
+ color:#b9afb5;
+ font-size:14px;
+ line-height:1.9;
+ margin-top:20px;
 }
-.value{
- border-top:1px solid var(--gold);
- padding-top:12px;
-}
-.value strong{display:block;color:var(--gold);font-size:13px}
-.value span{font-size:11px;color:var(--muted)}
-.cta{
- padding:70px 25px;
+
+.final-cta{
  text-align:center;
+ padding:100px 25px;
  background:
- radial-gradient(ellipse at center,rgba(160,106,35,.18),transparent 65%),
- #11141c;
- border-top:1px solid var(--border);
- border-bottom:1px solid var(--border);
+ radial-gradient(ellipse at center,rgba(160,0,25,.25),transparent 65%),
+ #0b080b;
+ border-top:1px solid rgba(230,183,91,.13);
+ border-bottom:1px solid rgba(230,183,91,.13);
 }
-.cta h2{font-size:clamp(30px,5vw,48px);margin-bottom:12px}
-.cta p{color:var(--muted);margin-bottom:25px}
-.faq-list{max-width:850px;margin:auto}
-.faq-item{
- padding:21px 5px;
- border-bottom:1px solid #292d37;
+.final-cta h2{
+ font-family:Cinzel,serif;
+ font-size:clamp(30px,5vw,55px);
+ text-transform:uppercase;
 }
-.faq-item h3{font-size:16px;color:var(--gold);margin-bottom:7px}
-.faq-item p{font-size:14px;color:var(--muted)}
+.final-cta h2 span{color:var(--gold)}
+.final-cta p{
+ color:#b9afb5;
+ margin:18px auto 30px;
+ max-width:570px;
+ line-height:1.8;
+ font-size:14px;
+}
+
 footer{
- background:#07080c;
- padding:55px 0 22px;
+ max-width:1250px;
+ margin:auto;
+ padding:40px 25px;
 }
-.footer-grid{
- display:grid;
- grid-template-columns:1.5fr 1fr 1fr;
- gap:40px;
- padding-bottom:35px;
-}
-.footer-brand{font-size:25px;color:var(--gold);font-weight:900;letter-spacing:2px}
-.footer-grid p{color:var(--muted);font-size:13px;margin-top:13px;max-width:350px}
-.footer-grid h3{font-size:13px;color:var(--gold);margin-bottom:14px;letter-spacing:1px}
-.footer-links{display:grid;gap:9px}
-.footer-links a{font-size:13px;color:#c2c2c8}
-.footer-links a:hover{color:var(--gold)}
-.copyright{
- border-top:1px solid #252833;
- padding-top:20px;
+.footer-main{
  display:flex;
  justify-content:space-between;
- gap:15px;
+ align-items:center;
+ gap:25px;
  flex-wrap:wrap;
- color:#777b85;
+}
+.footer-links{
+ display:flex;
+ flex-wrap:wrap;
+ gap:20px;
+ color:#aaa0a5;
  font-size:11px;
 }
-@media(max-width:900px){
- .category-grid{grid-template-columns:repeat(3,1fr)}
+.footer-links a:hover{color:var(--gold)}
+.copyright{
+ border-top:1px solid rgba(255,255,255,.08);
+ margin-top:30px;
+ padding-top:22px;
+ color:#777078;
+ font-size:11px;
+ line-height:1.8;
+}
+
+@keyframes pulse{
+ from{transform:scale(.9);opacity:.6}
+ to{transform:scale(1.15);opacity:1}
+}
+
+@media(max-width:850px){
+ .nav-links{gap:13px;font-size:9px}
+ .hero{min-height:680px}
+ .hero-stamp{right:5%;bottom:50px;width:125px;height:125px;font-size:11px}
  .featured{grid-template-columns:1fr}
- .featured-image{min-height:320px}
+ .featured-image,.featured-image img{min-height:300px}
+ .genre-grid{grid-template-columns:repeat(2,1fr)}
  .about-grid{gap:30px}
 }
-@media(max-width:650px){
- .nav{padding:15px 0;flex-direction:column}
- .navlinks{justify-content:center;gap:13px}
- .navlinks a{font-size:10px}
- .brand{font-size:23px}
- .hero{min-height:580px}
- .hero-content{padding:80px 0}
- .hero h1{letter-spacing:-1px}
- .hero p{font-size:15px}
- .section{padding:65px 0}
- .story-intro{grid-template-columns:1fr}
- .category-grid{grid-template-columns:repeat(2,1fr)}
- .category{min-height:150px;padding:15px}
- .featured-copy{padding:25px}
- .featured-copy h3{font-size:27px}
+@media(max-width:600px){
+ .nav{padding:15px;flex-wrap:wrap}
+ .logo{font-size:19px}
+ .nav-links{width:100%;justify-content:space-between;gap:8px;font-size:8px}
+ .nav-button{display:none}
+ .hero{min-height:680px}
+ .hero-inner{padding:95px 20px 130px}
+ .hero h1{font-size:clamp(43px,12vw,65px);letter-spacing:-2px}
+ .hero-description{font-size:13px}
+ .hero-stamp{display:none}
+ .section{padding:70px 20px}
+ .featured-content{padding:32px 24px}
+ .genre-grid{grid-template-columns:1fr}
+ .genre{min-height:175px}
+ .original{padding:38px 25px}
  .about-grid{grid-template-columns:1fr}
- .about-art{min-height:260px}
- .values{gap:9px}
- .value strong{font-size:11px}
- .value span{font-size:10px}
- .footer-grid{grid-template-columns:1fr 1fr}
- .footer-grid>div:first-child{grid-column:1/-1}
- .copyright{flex-direction:column}
+ .about-mark{min-height:220px}
+ .final-cta{padding:75px 20px}
+ .footer-main{align-items:flex-start;flex-direction:column}
 }
 </style>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebSite",
+ "name":"ARYAN FICTION",
+ "url":"https://aryanfiction19.github.io/",
+ "description":"Cinematic fantasy, mystery, science fiction and original storytelling."
+}
+</script>
 </head>
 
 <body>
-<div class="topline"></div>
+
+<div class="top-line"></div>
 
 <header>
- <div class="container nav">
-  <a href="index.html" class="brand">ARYAN <span>FICTION</span></a>
-  <nav class="navlinks">
-   <a href="index.html">HOME</a>
-   <a href="#original-stories">STORIES</a>
-   <a href="#genres">GENRES</a>
-   <a href="ai-movies.html">AI MOVIES</a>
-   <a href="about.html">ABOUT</a>
-   <a href="contact.html" class="nav-cta">CONTACT</a>
-  </nav>
- </div>
+ <nav class="nav">
+  <a href="index.html" class="logo">ARYAN <span>FICTION</span></a>
+  <div class="nav-links">
+   <a href="index.html">Home</a>
+   <a href="ai-movies.html">AI Movies</a>
+   <a href="#genres">Genres</a>
+   <a href="#original-stories">Stories</a>
+   <a href="about.html">About</a>
+  </div>
+  <a class="nav-button" href="https://www.youtube.com/@aryanfiction" target="_blank" rel="noopener">YouTube Channel ↗</a>
+ </nav>
 </header>
 
 <main>
 
 <section class="hero">
- <div class="container">
-  <div class="hero-content">
-   <div class="eyebrow">A WORLD BEYOND IMAGINATION</div>
-   <h1>EVERY STORY<br>HAS A <span>UNIVERSE.</span></h1>
-   <p>
-    Welcome to ARYAN FICTION — an independent creative universe
-    for original fictional stories, mysterious adventures,
-    fantasy worlds and cinematic Hindi entertainment.
-   </p>
-   <div class="actions">
-    <a href="#original-stories" class="btn btn-primary">DISCOVER OUR STORIES ↗</a>
-    <a href="ai-movies.html" class="btn btn-outline">EXPLORE AI MOVIES</a>
-   </div>
-   <div class="hero-note">IMAGINATION • STORIES • CINEMA</div>
+ <div class="hero-inner">
+  <div class="eyebrow">Welcome to the cinematic universe</div>
+
+  <h1>
+   ENTER THE<br>
+   <span class="red">UNKNOWN</span><br>
+   <span class="gold">WORLD.</span>
+  </h1>
+
+  <p class="hero-description">
+   Beyond reality. Beyond time. Beyond imagination.
+   Discover extraordinary cinematic adventures, mysterious worlds
+   and original stories that take you somewhere you have never been.
+  </p>
+
+  <div class="hero-actions">
+   <a class="primary-btn" href="ai-movies.html">Explore Movies ↗</a>
+   <a class="secondary-btn" href="#original-stories">Discover Stories</a>
   </div>
  </div>
-</section>
 
-<section class="section">
- <div class="container">
-  <div class="section-heading">
-   <div class="kicker">FEATURED CINEMATIC EXPERIENCE</div>
-   <h2>ENTER THE WORLD OF <span class="gold">CINEMA</span></h2>
-   <p>Discover the cinematic adventures created and presented by ARYAN FICTION.</p>
-  </div>
-
-  <article class="featured">
-   <div class="featured-image">
-    <img src="https://img.youtube.com/vi/zTZv5KFz9mc/maxresdefault.jpg"
-     alt="Aryan Myra cinematic time travel movie poster"
-     loading="lazy">
-   </div>
-   <div class="featured-copy">
-    <span class="pill">FEATURED MOVIE • TIME TRAVEL</span>
-    <h3>ARYAN – MYRA</h3>
-    <p>
-     A modern pilot finds himself in an ancient kingdom thousands
-     of years in the past. A journey across two different worlds
-     filled with adventure, courage and emotion.
-    </p>
-    <a class="text-link" href="https://youtu.be/zTZv5KFz9mc"
-     target="_blank" rel="noopener">WATCH THE FEATURED MOVIE ↗</a>
-   </div>
-  </article>
+ <div class="hero-stamp">
+  BEYOND<br>IMAGINATION
+  <small>EST. ARYAN FICTION</small>
  </div>
+ <div class="hero-bottom"></div>
 </section>
 
-<section class="section section-dark" id="original-stories">
- <div class="container">
-  <div class="section-heading">
-   <div class="kicker">THE WRITTEN FICTION COLLECTION</div>
-   <h2>ORIGINAL <span class="gold">STORY WORLD</span></h2>
-   <p>
-    A separate collection of original fictional worlds, characters
-    and narratives. Every story is developed as its own creative work.
-   </p>
-  </div>
+<section class="section" id="featured">
+ <div class="section-heading">
+  <div class="small">Featured cinematic experience</div>
+  <h2>ENTER THE <span>LEGEND</span></h2>
+  <p>Step into a world where the impossible becomes reality.</p>
+ </div>
 
-  <div class="story-intro">
-   <article class="story-card">
-    <div class="story-number">01 / FICTION</div>
-    <h3>New Worlds</h3>
-    <p>Explore imaginative places, extraordinary discoveries and fictional worlds beyond everyday life.</p>
-    <a href="#genres" class="text-link">EXPLORE GENRES ↗</a>
-   </article>
-   <article class="story-card">
-    <div class="story-number">02 / CHARACTERS</div>
-    <h3>Unforgettable Characters</h3>
-    <p>Meet original fictional characters with unique journeys, difficult choices and unexpected destinies.</p>
-    <a href="#genres" class="text-link">DISCOVER THEMES ↗</a>
-   </article>
-   <article class="story-card">
-    <div class="story-number">03 / CHAPTERS</div>
-    <h3>Stories in Chapters</h3>
-    <p>Enjoy carefully developed narratives with introductions, chapters, visual scenes and complete endings.</p>
-    <a href="#genres" class="text-link">VIEW CATEGORIES ↗</a>
-   </article>
+ <div class="featured">
+  <div class="featured-image">
+   <img src="https://img.youtube.com/vi/xkW31XBoouA/maxresdefault.jpg"
+    alt="ARYAN FICTION fantasy time travel movie poster">
+  </div>
+  <div class="featured-content">
+   <span class="tag">Featured AI Movie</span>
+   <h3>5500 YEARS INTO THE PAST</h3>
+   <p>
+    A journey beyond time. An unexpected world. A destiny that changes
+    everything. Discover this cinematic adventure from ARYAN FICTION.
+   </p>
+   <a class="primary-btn" href="https://youtu.be/xkW31XBoouA" target="_blank" rel="noopener">Watch the Movie ↗</a>
   </div>
  </div>
 </section>
 
 <section class="section" id="genres">
- <div class="container">
-  <div class="section-heading">
-   <div class="kicker">CHOOSE YOUR NEXT WORLD</div>
-   <h2>EXPLORE OUR <span class="gold">GENRES</span></h2>
-   <p>Different genres, different emotions and endless possibilities for storytelling.</p>
-  </div>
+ <div class="section-heading">
+  <div class="small">Explore the universe</div>
+  <h2>CHOOSE YOUR <span>WORLD</span></h2>
+  <p>Every world has a secret. Every journey has a story.</p>
+ </div>
 
-  <div class="category-grid">
-   <a href="stories.html#fantasy" class="category">
-    <div class="symbol">♛</div>
-    <h3>Royal Fantasy</h3>
-    <p>Kingdoms, legends and magical worlds</p>
-   </a>
-   <a href="stories.html#scifi" class="category">
-    <div class="symbol">✧</div>
-    <h3>Science Fiction</h3>
-    <p>Future worlds and discoveries</p>
-   </a>
-   <a href="stories.html#horror" class="category">
-    <div class="symbol">◈</div>
-    <h3>Horror & Mystery</h3>
-    <p>Secrets, suspense and unknown forces</p>
-   </a>
-   <a href="stories.html#romance" class="category">
-    <div class="symbol">♡</div>
-    <h3>Romance & Drama</h3>
-    <p>Relationships and human emotions</p>
-   </a>
-   <a href="stories.html#adventure" class="category">
-    <div class="symbol">⚔</div>
-    <h3>Adventure</h3>
-    <p>Journeys, challenges and exploration</p>
-   </a>
-  </div>
+ <div class="genre-grid">
+  <a class="genre" href="#original-stories">
+   <div class="number">01 / FANTASY</div>
+   <h3>Royal Fantasy</h3>
+   <p>Ancient kingdoms, forgotten legends and extraordinary worlds.</p>
+  </a>
+
+  <a class="genre" href="#original-stories">
+   <div class="number">02 / FUTURE</div>
+   <h3>Science Fiction</h3>
+   <p>Unknown dimensions, futuristic mysteries and impossible discoveries.</p>
+  </a>
+
+  <a class="genre" href="#original-stories">
+   <div class="number">03 / DARKNESS</div>
+   <h3>Horror & Mystery</h3>
+   <p>Dark secrets, hidden truths and mysteries waiting to be uncovered.</p>
+  </a>
+
+  <a class="genre" href="#original-stories">
+   <div class="number">04 / EMOTIONS</div>
+   <h3>Romance & Drama</h3>
+   <p>Unforgettable emotions, difficult choices and powerful relationships.</p>
+  </a>
+
+  <a class="genre" href="#original-stories">
+   <div class="number">05 / ADVENTURE</div>
+   <h3>Epic Adventure</h3>
+   <p>Dangerous journeys, unexpected challenges and brave discoveries.</p>
+  </a>
+
+  <a class="genre" href="ai-movies.html">
+   <div class="number">06 / CINEMA</div>
+   <h3>AI Movies</h3>
+   <p>Explore cinematic adventures and visual storytelling.</p>
+  </a>
  </div>
 </section>
 
-<section class="section section-dark">
- <div class="container about-grid">
-  <div class="about-art">
-   <div class="about-monogram">AF</div>
+<section class="section" id="original-stories">
+ <div class="original">
+  <div class="section-heading">
+   <div class="small">A universe of original imagination</div>
   </div>
-  <div class="about-copy">
-   <div class="kicker">OUR CREATIVE IDENTITY</div>
-   <h2>WELCOME TO <span class="gold">ARYAN FICTION</span></h2>
-   <p>
-    ARYAN FICTION is an independent digital storytelling and
-    entertainment platform built around imagination, fictional
-    narratives and cinematic creativity.
-   </p>
-   <p>
-    Our platform brings together original written fiction and
-    AI-assisted cinematic entertainment. We aim to develop
-    distinctive stories, meaningful characters and engaging
-    experiences for readers and viewers.
-   </p>
-   <div class="values">
-    <div class="value">
-     <strong>IMAGINATION</strong>
-     <span>Creative worlds</span>
-    </div>
-    <div class="value">
-     <strong>STORYTELLING</strong>
-     <span>Original narratives</span>
-    </div>
-    <div class="value">
-     <strong>CINEMA</strong>
-     <span>Visual experiences</span>
-    </div>
+  <h2>STORIES THAT<br>BREAK THE <span>RULES.</span></h2>
+  <p>
+   Discover original fictional worlds, unforgettable characters and
+   thrilling adventures created for readers. A new journey begins
+   with every story.
+  </p>
+  <a class="primary-btn" href="stories.html">Explore Written Stories ↗</a>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="about-grid">
+  <div class="about-mark">
+   <strong>AF</strong>
+  </div>
+  <div class="about-text">
+   <div class="section-heading">
+    <div class="small">The vision behind the universe</div>
    </div>
-   <br>
-   <a href="about.html" class="text-link">MORE ABOUT US ↗</a>
+   <h2>WELCOME TO<br><span>ARYAN FICTION</span></h2>
+   <p>
+    ARYAN FICTION is a creative destination for cinematic entertainment
+    and imaginative storytelling. Explore AI movies, fictional worlds,
+    fantasy adventures and original written stories.
+   </p>
+   <p>
+    Our vision is simple: create experiences that take imagination
+    beyond the ordinary.
+   </p>
+   <a class="secondary-btn" href="about.html" style="margin-top:25px">Discover Our World ↗</a>
   </div>
  </div>
 </section>
 
-<section class="cta">
- <div class="container">
-  <div class="kicker">THE NEXT WORLD IS WAITING</div>
-  <h2>LET YOUR <span class="gold">IMAGINATION</span> BEGIN.</h2>
-  <p>Explore cinematic Hindi movies and discover the creative universe of ARYAN FICTION.</p>
-  <div class="actions" style="justify-content:center">
-   <a href="ai-movies.html" class="btn btn-primary">EXPLORE ALL MOVIES</a>
-   <a href="https://www.youtube.com/@aryanfiction"
-    target="_blank" rel="noopener" class="btn btn-outline">SUBSCRIBE ON YOUTUBE ↗</a>
-  </div>
- </div>
-</section>
-
-<section class="section">
- <div class="container">
-  <div class="section-heading">
-   <div class="kicker">HELP & INFORMATION</div>
-   <h2>FREQUENTLY ASKED <span class="gold">QUESTIONS</span></h2>
-   <p>Learn more about the ARYAN FICTION platform and its content.</p>
-  </div>
-
-  <div class="faq-list">
-   <article class="faq-item">
-    <h3>What is ARYAN FICTION?</h3>
-    <p>ARYAN FICTION is an independent creative platform featuring fictional storytelling, Hindi entertainment and AI-assisted cinematic projects.</p>
-   </article>
-   <article class="faq-item">
-    <h3>What kind of content can I explore?</h3>
-    <p>You can explore fantasy, science fiction, mystery, horror, romance, adventure and cinematic movie experiences.</p>
-   </article>
-   <article class="faq-item">
-    <h3>Are the written stories separate from YouTube movies?</h3>
-    <p>Our written fiction collection is intended to feature independently developed stories, separate from the plots of our YouTube movies.</p>
-   </article>
-   <article class="faq-item">
-    <h3>How can I contact ARYAN FICTION?</h3>
-    <p>For questions, feedback or other enquiries, visit our Contact Us page.</p>
-    <a class="text-link" href="contact.html">CONTACT US ↗</a>
-   </article>
-  </div>
- </div>
+<section class="final-cta">
+ <h2>THE UNKNOWN <span>AWAITS.</span></h2>
+ <p>
+  Your next extraordinary journey is just one click away.
+  Enter the world of ARYAN FICTION.
+ </p>
+ <a class="primary-btn" href="ai-movies.html">Explore the Universe ↗</a>
 </section>
 
 </main>
 
 <footer>
- <div class="container">
-  <div class="footer-grid">
-   <div>
-    <div class="footer-brand">ARYAN FICTION</div>
-    <p>
-     An independent creative universe for original fictional
-     storytelling, imaginative adventures and cinematic Hindi entertainment.
-    </p>
-   </div>
-   <div>
-    <h3>EXPLORE</h3>
-    <div class="footer-links">
-     <a href="index.html">Home</a>
-     <a href="#original-stories">Original Stories</a>
-     <a href="ai-movies.html">AI Movies</a>
-     <a href="about.html">About Us</a>
-     <a href="contact.html">Contact Us</a>
-    </div>
-   </div>
-   <div>
-    <h3>INFORMATION</h3>
-    <div class="footer-links">
-     <a href="privacy.html">Privacy Policy</a>
-     <a href="disclaimer.html">Disclaimer</a>
-     <a href="terms.html">Terms & Conditions</a>
-     <a href="https://www.youtube.com/@aryanfiction" target="_blank" rel="noopener">YouTube Channel ↗</a>
-    </div>
-   </div>
+ <div class="footer-main">
+  <a href="index.html" class="logo">ARYAN <span>FICTION</span></a>
+  <div class="footer-links">
+   <a href="index.html">Home</a>
+   <a href="ai-movies.html">AI Movies</a>
+   <a href="about.html">About</a>
+   <a href="contact.html">Contact</a>
+   <a href="privacy.html">Privacy</a>
+   <a href="disclaimer.html">Disclaimer</a>
+   <a href="terms.html">Terms</a>
   </div>
-
-  <div class="copyright">
-   <span>© 2026 ARYAN FICTION. All Rights Reserved.</span>
-   <span>IMAGINATION HAS NO LIMITS.</span>
-  </div>
+ </div>
+ <div class="copyright">
+  © 2026 ARYAN FICTION. All rights reserved.<br>
+  A creative universe of cinematic entertainment and original storytelling.
  </div>
 </footer>
 
