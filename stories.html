@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Original Written Stories | ARYAN FICTION</title>
+<meta name="description" content="Explore original Hindi fantasy, horror, mystery, romance, science fiction and adventure stories at ARYAN FICTION.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aryanfiction19.github.io/stories.html">
+<meta name="theme-color" content="#090609">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--red:#e50920;--gold:#e6b75b;--bg:#080609}
+body{
+ background:var(--bg);
+ color:white;
+ font-family:Inter,Arial,sans-serif;
+}
+a{text-decoration:none;color:inherit}
+.topline{height:3px;background:linear-gradient(90deg,transparent,#e50920,#e6b75b,transparent)}
+header{
+ position:sticky;top:0;z-index:10;
+ background:rgba(8,6,9,.95);
+ border-bottom:1px solid #35202a;
+ backdrop-filter:blur(15px);
+}
+nav{
+ max-width:1200px;margin:auto;padding:19px 22px;
+ display:flex;justify-content:space-between;align-items:center;gap:20px;
+}
+.logo{font-family:Cinzel,serif;font-size:22px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--red)}
+.links{display:flex;gap:25px;font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:800}
+.links a:hover{color:var(--gold)}
+.hero{
+ min-height:490px;
+ padding:100px 22px;
+ display:flex;align-items:center;
+ background:
+ linear-gradient(90deg,rgba(5,4,7,.97),rgba(10,5,9,.75),rgba(8,5,8,.55)),
+ radial-gradient(ellipse at 80% 40%,rgba(190,0,30,.35),transparent 55%),
+ linear-gradient(135deg,#18070d,#090609);
+ border-bottom:1px solid #49202b;
+ position:relative;overflow:hidden;
+}
+.hero:after{
+ content:"";position:absolute;width:450px;height:450px;
+ right:-100px;top:30px;border:1px solid rgba(230,183,91,.16);
+ border-radius:50%;box-shadow:0 0 0 35px rgba(230,183,91,.025),0 0 0 70px rgba(230,183,91,.02);
+}
+.hero-inner{max-width:1200px;width:100%;margin:auto;position:relative;z-index:1}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:5px;font-weight:800;margin-bottom:25px}
+h1{
+ font-family:Cinzel,serif;font-size:clamp(43px,7vw,82px);
+ line-height:1.08;text-transform:uppercase;max-width:850px;
+}
+h1 span{color:var(--red);text-shadow:0 0 25px rgba(229,9,32,.45)}
+.hero p{color:#c0b6bc;line-height:1.9;max-width:620px;font-size:14px;margin-top:25px}
+.main{max-width:1200px;margin:auto;padding:75px 22px}
+.section-title{font-family:Cinzel,serif;font-size:35px;text-transform:uppercase}
+.section-title span{color:var(--gold)}
+.sub{color:#a9a0a5;font-size:13px;line-height:1.8;margin-top:12px}
+.search-area{margin:30px 0 45px}
+.search{
+ width:100%;padding:17px 20px;background:#130e12;
+ border:1px solid #56303a;color:white;font-size:14px;outline:none;
+}
+.search:focus{border-color:var(--gold)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0 40px}
+.filter{
+ border:1px solid #49303a;background:#130e12;color:#c9bfc4;
+ padding:11px 17px;cursor:pointer;font-size:10px;
+ font-weight:800;letter-spacing:1px;text-transform:uppercase;
+}
+.filter.active,.filter:hover{background:#a80019;border-color:#e50920;color:white}
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.story-card{
+ background:linear-gradient(145deg,#171015,#0c090c);
+ border:1px solid rgba(230,183,91,.18);
+ overflow:hidden;transition:.3s;
+}
+.story-card:hover{transform:translateY(-6px);border-color:var(--red);box-shadow:0 15px 40px #000}
+.cover{
+ height:225px;position:relative;overflow:hidden;
+ display:flex;align-items:center;justify-content:center;
+ background:
+ radial-gradient(circle at 50% 45%,rgba(220,0,35,.4),transparent 60%),
+ linear-gradient(135deg,#260b14,#090609);
+}
+.cover:before{
+ content:"";position:absolute;width:160px;height:160px;
+ border:1px solid rgba(230,183,91,.28);
+ transform:rotate(45deg);
+}
+.cover:after{
+ content:"";position:absolute;inset:0;
+ background:linear-gradient(0deg,rgba(0,0,0,.55),transparent);
+}
+.cover .cover-title{
+ position:relative;z-index:1;text-align:center;
+ padding:15px;font-family:Cinzel,serif;font-size:23px;
+ font-weight:900;color:var(--gold);text-shadow:0 3px 15px black;
+}
+.cover .cover-number{
+ position:absolute;top:15px;left:16px;z-index:2;
+ color:#fff;font-size:10px;letter-spacing:2px;
+}
+.story-content{padding:23px}
+.category{
+ color:var(--red);font-size:9px;font-weight:900;
+ letter-spacing:2px;text-transform:uppercase;
+}
+.story-content h3{
+ font-family:Cinzel,serif;font-size:20px;
+ line-height:1.45;margin:13px 0;
+}
+.story-content p{color:#a9a0a5;font-size:12px;line-height:1.8;min-height:65px}
+.read{
+ display:inline-block;margin-top:20px;padding:12px 17px;
+ border:1px solid rgba(230,183,91,.5);
+ color:var(--gold);font-size:10px;font-weight:900;letter-spacing:1px;
+}
+.read:hover{background:#a80019;border-color:#e50920;color:white}
+.empty{display:none;color:#c8bfc4;padding:30px 0}
+.note{
+ margin-top:65px;padding:35px;
+ background:linear-gradient(120deg,#19080e,#0d090c);
+ border:1px solid #53202d;
+}
+.note h2{font-family:Cinzel,serif;color:var(--gold);font-size:24px}
+.note p{color:#bcb2b8;font-size:13px;line-height:1.9;margin-top:13px}
+footer{
+ border-top:1px solid #302029;padding:35px 22px;
+ color:#918890;text-align:center;font-size:11px;line-height:2;
+}
+@media(max-width:850px){.story-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){
+ nav{flex-wrap:wrap}.links{width:100%;justify-content:space-between;gap:8px;font-size:9px}
+ .story-grid{grid-template-columns:1fr}
+ .hero{min-height:430px;padding:75px 20px}
+ .main{padding:55px 18px}
+ .cover{height:210px}
+}
+</style>
+</head>
+
+<body>
+<div class="topline"></div>
+<header>
+<nav>
+<a href="index.html" class="logo">ARYAN <span>FICTION</span></a>
+<div class="links">
+<a href="index.html">Home</a>
+<a href="ai-movies.html">AI Movies</a>
+<a href="stories.html">Stories</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-inner">
+<div class="eyebrow">THE ORIGINAL STORY COLLECTION</div>
+<h1>ENTER THE<br><span>WORLD OF</span><br>STORIES.</h1>
+<p>
+Welcome to a universe of original imagination. Discover mysterious
+kingdoms, terrifying secrets, extraordinary adventures and emotional
+journeys through our collection of fictional stories.
+</p>
+</div>
+</section>
+
+<main class="main">
+<h2 class="section-title">THE STORY <span>LIBRARY</span></h2>
+<p class="sub">Find your next unforgettable journey. Choose a genre or search for a story.</p>
+
+<div class="search-area">
+<input class="search" id="search" type="search" placeholder="Search stories by title or genre...">
+</div>
+
+<div class="filters">
+<button class="filter active" data-filter="all">All Stories</button>
+<button class="filter" data-filter="fantasy">Royal Fantasy</button>
+<button class="filter" data-filter="horror">Horror & Mystery</button>
+<button class="filter" data-filter="scifi">Science Fiction</button>
+<button class="filter" data-filter="romance">Romance & Drama</button>
+<button class="filter" data-filter="adventure">Adventure</button>
+</div>
+
+<div class="story-grid" id="storyGrid">
+
+<article class="story-card" data-category="fantasy">
+<div class="cover">
+<span class="cover-number">STORY 001</span>
+<div class="cover-title">THE<br>FORGOTTEN<br>EMPIRE</div>
+</div>
+<div class="story-content">
+<div class="category">Royal Fantasy</div>
+<h3>आखिरी साम्राज्य का रहस्य</h3>
+<p>एक भूले हुए साम्राज्य के खंडहरों में छिपा है ऐसा रहस्य, जो इतिहास बदल सकता है।</p>
+<a class="read" href="story-001.html">READ STORY ↗</a>
+</div>
+</article>
+
+<article class="story-card" data-category="horror">
+<div class="cover" style="background:radial-gradient(circle at 50% 40%,#52101c,transparent 55%),linear-gradient(135deg,#15080e,#050506)">
+<span class="cover-number">STORY 002</span>
+<div class="cover-title">THE<br>LAST<br>DOOR</div>
+</div>
+<div class="story-content">
+<div class="category">Horror & Mystery</div>
+<h3>आखिरी दरवाज़े के पीछे</h3>
+<p>एक बंद कमरे से हर रात आवाज़ आती है। लेकिन उस कमरे की चाबी किसी के पास नहीं।</p>
+<a class="read" href="story-002.html">READ STORY ↗</a>
+</div>
+</article>
+
+<article class="story-card" data-category="scifi">
+<div class="cover" style="background:radial-gradient(circle at 50% 45%,#164b74,transparent 55%),linear-gradient(135deg,#07111c,#080609)">
+<span class="cover-number">STORY 003</span>
+<div class="cover-title">BEYOND<br>THE<br>UNIVERSE</div>
+</div>
+<div class="story-content">
+<div class="category">Science Fiction</div>
+<h3>आखिरी सिग्नल</h3>
+<p>अंतरिक्ष से मिला एक संदेश इंसानियत के भविष्य का सबसे बड़ा सवाल बन जाता है।</p>
+<a class="read" href="story-003.html">READ STORY ↗</a>
+</div>
+</article>
+
+<article class="story-card" data-category="romance">
+<div class="cover" style="background:radial-gradient(circle at 50% 40%,#71313f,transparent 55%),linear-gradient(135deg,#1b0a13,#080609)">
+<span class="cover-number">STORY 004</span>
+<div class="cover-title">THE<br>UNWRITTEN<br>LETTER</div>
+</div>
+<div class="story-content">
+<div class="category">Romance & Drama</div>
+<h3>वो ख़त जो कभी भेजा नहीं गया</h3>
+<p>एक अधूरी चिट्ठी में छिपे शब्द कई साल बाद दो ज़िंदगियों को फिर जोड़ देते हैं।</p>
+<a class="read" href="story-004.html">READ STORY ↗</a>
+</div>
+</article>
+
+<article class="story-card" data-category="adventure">
+<div class="cover" style="background:radial-gradient(circle at 50% 40%,#69501a,transparent 55%),linear-gradient(135deg,#19130a,#080609)">
+<span class="cover-number">STORY 005</span>
+<div class="cover-title">THE<br>LOST<br>HORIZON</div>
+</div>
+<div class="story-content">
+<div class="category">Adventure</div>
+<h3>खोया हुआ क्षितिज</h3>
+<p>एक अनजान नक्शा चार दोस्तों को ऐसी जगह ले जाता है, जिसका ज़िक्र किसी किताब में नहीं।</p>
+<a class="read" href="story-005.html">READ STORY ↗</a>
+</div>
+</article>
+
+<article class="story-card" data-category="fantasy">
+<div class="cover" style="background:radial-gradient(circle at 50% 40%,#6d3420,transparent 55%),linear-gradient(135deg,#1b0d09,#080609)">
+<span class="cover-number">STORY 006</span>
+<div class="cover-title">THE<br>CURSED<br>CROWN</div>
+</div>
+<div class="story-content">
+<div class="category">Royal Fantasy</div>
+<h3>शापित मुकुट</h3>
+<p>एक पुराने मुकुट को पहनने वाला हर राजा एक ही रहस्यमयी सपना देखने लगता है।</p>
+<a class="read" href="story-006.html">READ STORY ↗</a>
+</div>
+</article>
+
+</div>
+
+<p class="empty" id="empty">इस खोज से मेल खाती कोई कहानी नहीं मिली।</p>
+
+<div class="note">
+<h2>EVERY STORY HAS A SECRET.</h2>
+<p>
+यहाँ प्रकाशित होने वाली कहानियाँ ARYAN FICTION के लिए स्वतंत्र रूप से
+रची गई काल्पनिक रचनाएँ होंगी। हर कहानी का अपना अलग संसार, पात्र और कथानक होगा।
+नई कहानियाँ और अध्याय समय-समय पर जोड़े जाएंगे।
+</p>
+</div>
+</main>
+
+<footer>
+<strong>ARYAN FICTION</strong><br>
+<a href="index.html">Home</a> ·
+<a href="ai-movies.html">AI Movies</a> ·
+<a href="about.html">About</a> ·
+<a href="contact.html">Contact</a> ·
+<a href="privacy.html">Privacy Policy</a><br>
+© 2026 ARYAN FICTION. All rights reserved.
+</footer>
+
+<script>
+const search=document.getElementById('search');
+const cards=[...document.querySelectorAll('.story-card')];
+const buttons=[...document.querySelectorAll('.filter')];
+const empty=document.getElementById('empty');
+let current='all';
+
+function update(){
+ const term=search.value.toLowerCase().trim();
+ let visible=0;
+ cards.forEach(card=>{
+  const matchCategory=current==='all'||card.dataset.category===current;
+  const matchText=card.innerText.toLowerCase().includes(term);
+  const show=matchCategory&&matchText;
+  card.style.display=show?'':'none';
+  if(show)visible++;
+ });
+ empty.style.display=visible?'none':'block';
+}
+search.addEventListener('input',update);
+buttons.forEach(button=>{
+ button.addEventListener('click',()=>{
+  current=button.dataset.filter;
+  buttons.forEach(b=>b.classList.remove('active'));
+  button.classList.add('active');
+  update();
+ });
+});
+</script>
+</body>
+</html>
